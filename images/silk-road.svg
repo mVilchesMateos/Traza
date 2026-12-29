@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340">
+<defs><pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#1b6475" opacity=".46"/><circle r="1.5" fill="#5be0e6"/></pattern><radialGradient id="glow"><stop stop-color="#0e4653"/><stop offset="1" stop-color="#071424"/></radialGradient></defs>
+<rect width="620" height="340" fill="url(#glow)"/><rect width="620" height="340" fill="url(#grid)"/>
+<g fill="none" stroke="#62f3dc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M75 100V65h35m400 0h35v35M75 240v35h35m400 0h35v-35" stroke-width="1" opacity=".75"/>
+<g transform="translate(310 170) rotate(0)"><rect x="-119" y="-89" width="238" height="151" rx="8" fill="#0d364d"/>
+<rect x="-106" y="-76" width="212" height="125" rx="4" fill="#061624"/>
+<path d="M-119 63h238l31 23-5 8h-290l-5-8z" fill="#226373"/><path d="M-30 75h60"/>
+<rect x="-26" y="-21" width="52" height="43" rx="5" fill="#226373"/><path d="M-16-21v-15a16 16 0 0 1 32 0 M0-4v12"/>
+<path d="M-94-48h25m-25 16h42m-42 16h27m-27 16h38m95 4h44M51 18h32" opacity=".55"/></g></g></svg>

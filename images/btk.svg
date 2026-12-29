@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340">
+<defs><pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#1b6475" opacity=".46"/><circle r="1.5" fill="#5be0e6"/></pattern><radialGradient id="glow"><stop stop-color="#0e4653"/><stop offset="1" stop-color="#071424"/></radialGradient></defs>
+<rect width="620" height="340" fill="url(#glow)"/><rect width="620" height="340" fill="url(#grid)"/>
+<g fill="none" stroke="#62f3dc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M75 100V65h35m400 0h35v35M75 240v35h35m400 0h35v-35" stroke-width="1" opacity=".75"/>
+<g transform="translate(310 170) rotate(-10)"><path d="M-98-97H72L98-72V94H-98Z" fill="#113849"/>
+<path d="M-62-97h120v75H-62Z" fill="#1e6e7c"/><path d="M16-85h23v50H16Z" fill="#051322"/>
+<path d="M-66 94V12H66v82" fill="#165163"/><path d="M-45 33h90m-90 21h90m-90 21h62"/>
+<path d="M-88 65h10v13h-10ZM78 65h10v13H78Z"/></g></g></svg>

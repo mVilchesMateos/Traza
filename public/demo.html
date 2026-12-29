@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Demo interactiva · Traza</title>
+    <meta name="description" content="Caso práctico con registros ficticios. Compara dos copias mediante SHA-256, interpreta los hechos y descarga el informe.">
+    <meta name="theme-color" content="#050f1b">
+    <link rel="icon" href="../images/traza.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script defer src="../js/menu.js"></script>
+    <script defer src="../js/demo.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
+        <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
+        <nav id="menu" aria-label="Principal">
+          <a href="producto.html" class="section-active">Producto</a>
+          <a href="empresa.html">Empresa</a>
+          <a href="equipo.html">Equipo</a>
+          <a href="blog.html">Blog</a>
+          <a href="socios.html">Socios</a>
+          <a href="faq.html">FAQ</a>
+        </nav>
+        <a class="btn contact" href="contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="intro compact">
+        <div class="wrap">
+          <p class="label">Demo interactiva · EV-024</p>
+          <h1>¿Se copiaron los archivos?</h1>
+          <p class="lead">El 12 de noviembre de 2026 se conectó un USB al portátil de una empresa. Verifica una copia del registro y decide qué puede afirmar el informe.</p>
+        </div>
+      </section>
+      <section class="wrap block lab">
+        <div class="panel">
+          <h2>Verifica la copia</h2>
+          <p>Las dos copias tienen el mismo nombre. Selecciona una y compara su huella con la que anotó Soporte al recoger el registro.</p>
+          <div class="choice" role="group" aria-label="Copia del registro">
+            <button type="button" aria-pressed="true" data-copy="A">Copia A</button>
+            <button type="button" aria-pressed="false" data-copy="B">Copia B</button>
+          </div>
+          <div class="log">
+            <p class="small" id="archivo">actividad.log · Copia A · UTC</p>
+            <pre id="lineas"></pre>
+          </div>
+          <dl class="digests">
+            <dt>SHA-256 de referencia</dt>
+            <dd id="ref"></dd>
+            <dt>SHA-256 de la copia</dt>
+            <dd id="hash">Pendiente de verificación</dd>
+          </dl>
+          <button class="btn primary" type="button" id="verificar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5z"/><path d="m8.3 11.6 2.5 2.6 5-5"/></svg>Verificar integridad</button>
+          <p class="feedback" role="status" id="estado"></p>
+          <noscript>
+            <p>Activa JavaScript para comparar las copias y guardar el informe.</p>
+          </noscript>
+        </div>
+        <aside class="casebox">
+          <p class="label">Registro de custodia</p>
+          <h2>Recorrido de EV-024</h2>
+          <p>Datos ficticios · 12/11/2026 · UTC</p>
+          <ol class="timeline">
+            <li>
+              <time>09:12</time>
+              <div>
+                <b>Recepción del registro</b>
+                <p>Soporte entrega el archivo de actividad del portátil.</p>
+              </div>
+            </li>
+            <li>
+              <time>09:24</time>
+              <div>
+                <b>Verificación de la copia</b>
+                <p>El laboratorio compara las huellas SHA-256.</p>
+              </div>
+            </li>
+            <li>
+              <time>10:05</time>
+              <div>
+                <b>Revisión de los accesos</b>
+                <p>El equipo de análisis contrasta los eventos.</p>
+              </div>
+            </li>
+          </ol>
+          <dl class="digests">
+            <dt>Origen</dt>
+            <dd>Portátil PT-07 · Soporte</dd>
+            <dt>Ubicación del original</dt>
+            <dd>Depósito del laboratorio · L-03</dd>
+            <dt>Herramienta del ejercicio</dt>
+            <dd id="motor">Traza Demo 1.0 · SHA-256</dd>
+          </dl>
+        </aside>
+        <div class="panel conclusion">
+          <h2>Redacta el hallazgo</h2>
+          <p id="ayuda">Para evaluar una conclusión, verifica primero una copia que coincida con la referencia.</p>
+          <fieldset id="opciones" disabled>
+            <legend>¿Qué demuestra el registro verificado?</legend>
+            <label><input type="radio" name="conclusion" value="copia">Alguien copió la carpeta de clientes al USB.</label>
+            <label><input type="radio" name="conclusion" value="hechos">Se conectó un USB y se abrió la carpeta. Falta confirmar si hubo una transferencia.</label>
+            <label><input type="radio" name="conclusion" value="nada">Nadie copió datos, porque no hay una escritura registrada.</label>
+          </fieldset>
+          <p id="respuesta" role="status" class="feedback"></p>
+          <div class="actions">
+            <button type="button" class="btn primary" id="informe" disabled><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h6"/></svg>Descargar informe (.txt)</button>
+            <button type="button" class="btn outline" id="reiniciar">Reiniciar caso</button>
+          </div>
+        </div>
+      </section>
+      <section class="cta">
+        <div class="wrap spread">
+          <div>
+            <h2>¿Por qué importan las horas?</h2>
+            <p>Consulta cómo se interpretan las fechas de un archivo.</p>
+          </div>
+          <a class="btn primary" href="fechas.html">Leer sobre MACB</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
+          <p>Custodia de evidencias digitales</p>
+        </div>
+        <div>
+          <h2>Producto</h2>
+          <a href="producto.html" class="section-active">Producto</a>
+          <a href="demo.html" aria-current="page">Demo interactiva</a>
+          <a href="blog.html">Blog</a>
+        </div>
+        <div>
+          <h2>Empresa</h2>
+          <a href="empresa.html">Empresa</a>
+          <a href="equipo.html">Equipo</a>
+          <a href="socios.html">Socios</a>
+        </div>
+        <div>
+          <h2>Ayuda</h2>
+          <a href="faq.html">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="legal.html">Aviso legal y privacidad</a>
+        </div>
+      </div>
+      <div class="wrap fine">
+        <span>© 2026 Traza · Proyecto académico</span><span>Grupo 2 · B2 · Universidad Francisco de Vitoria</span>
+      </div>
+    </footer>
+  </body>
+</html>

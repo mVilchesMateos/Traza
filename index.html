@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Traza · Custodia de evidencias digitales</title>
+    <meta name="description" content="Traza organiza la custodia de evidencias digitales para equipos de informática forense. Prueba una verificación SHA-256 y resuelve un caso de muestra.">
+    <meta name="theme-color" content="#050f1b">
+    <link rel="icon" href="images/traza.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script defer src="js/menu.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Traza, inicio"><img src="images/traza.svg" width="41" height="41" alt="">Traza</a>
+        <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
+        <nav id="menu" aria-label="Principal">
+          <a href="public/producto.html">Producto</a>
+          <a href="public/empresa.html">Empresa</a>
+          <a href="public/equipo.html">Equipo</a>
+          <a href="public/blog.html">Blog</a>
+          <a href="public/socios.html">Socios</a>
+          <a href="public/faq.html">FAQ</a>
+        </nav>
+        <a class="btn contact" href="public/contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero">
+        <div class="wrap stage">
+          <div class="hero-copy">
+            <p class="label">Informática forense</p>
+            <h1>Cada archivo<br><em>deja un rastro.</em></h1>
+            <p class="lead">Registra la cadena de custodia, verifica la integridad de cada evidencia digital y reconstruye lo ocurrido en una línea de tiempo.</p>
+            <div class="actions">
+              <a class="btn primary" href="public/demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.7v14.6L19 12z"/></svg>Probar la demo</a>
+              <a class="btn outline" href="public/producto.html">Ver producto</a>
+            </div>
+          </div>
+          <div class="visual" aria-hidden="true">
+            <img src="images/huella.webp" width="1312" height="1199" alt="" fetchpriority="high">
+            <span class="mark up"></span><span class="mark down"></span>
+            <span class="tag code">ID &nbsp; EV-024</span>
+            <span class="tag check">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></svg>
+            SHA-256</span>
+          </div>
+        </div>
+      </section>
+      <section class="strip" aria-label="Funciones principales">
+        <div class="wrap">
+          <div class="features">
+            <div class="feature">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8 3-3a5 5 0 0 1 7 7l-3 3a5 5 0 0 1-7 0M15 16l-3 3a5 5 0 0 1-7-7l3-3a5 5 0 0 1 7 0"/></svg>
+              <div>
+                <h3>Cadena de custodia</h3>
+                <p>Consulta quién tuvo cada archivo, cuándo y para qué.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5z"/><path d="m8.3 11.6 2.5 2.6 5-5"/></svg>
+              <div>
+                <h3>Integridad verificable</h3>
+                <p>Compara la huella SHA-256 de una copia con la de referencia.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>
+              <div>
+                <h3>Cronología del caso</h3>
+                <p>Ordena los hechos y vuelve a la fuente de cada hallazgo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block split">
+        <div>
+          <p class="label">Caso de muestra</p>
+          <h2>¿Qué pasó al conectar el USB?</h2>
+          <p>Un portátil registró una conexión USB y la apertura de una carpeta de clientes. ¿Basta para afirmar que alguien copió los archivos?</p>
+          <p>Revisa los registros del caso y decide qué puedes incluir en el informe.</p>
+          <a class="btn primary" href="public/demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5q0-2 2-2h6l3 3h7q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 10h20"/></svg>Abrir el caso EV-024</a>
+        </div>
+        <div class="casebox">
+          <div class="spread small">
+            <b>EV-024 / Registro de custodia</b><span>UTC</span>
+          </div>
+          <ol class="timeline">
+            <li>
+              <time>09:12</time>
+              <div>
+                <b>Recepción del registro</b>
+                <p>Soporte entrega el archivo de actividad del portátil.</p>
+              </div>
+            </li>
+            <li>
+              <time>09:24</time>
+              <div>
+                <b>Verificación de la copia</b>
+                <p>El laboratorio compara las huellas SHA-256.</p>
+              </div>
+            </li>
+            <li>
+              <time>10:05</time>
+              <div>
+                <b>Revisión de los accesos</b>
+                <p>El equipo de análisis contrasta los eventos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="light">
+        <div class="wrap block split">
+          <div>
+            <p class="label">Cuaderno forense</p>
+            <h2>Lo que cuenta un disquete.</h2>
+            <p>En 2005, los metadatos de un documento dieron una pista a quienes investigaban el caso BTK. ¿Qué hacía falta para confirmarla?</p>
+            <a class="btn outline" href="public/btk.html">Leer el caso</a>
+          </div>
+          <a class="art" href="public/btk.html" aria-label="Leer el artículo sobre BTK"><img src="images/btk.svg" loading="lazy" alt="Ilustración de un disquete en una cuadrícula de análisis"></a>
+        </div>
+      </section>
+      <section class="cta">
+        <div class="wrap spread">
+          <div>
+            <h2>¿Cómo trabajáis con las evidencias?</h2>
+            <p>Elige un plan según los casos que gestiona tu equipo.</p>
+          </div>
+          <a class="btn primary" href="public/producto.html#planes">Consultar planes</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a class="brand" href="index.html" aria-label="Traza, inicio"><img src="images/traza.svg" width="41" height="41" alt="">Traza</a>
+          <p>Custodia de evidencias digitales</p>
+        </div>
+        <div>
+          <h2>Producto</h2>
+          <a href="public/producto.html">Producto</a>
+          <a href="public/demo.html">Demo interactiva</a>
+          <a href="public/blog.html">Blog</a>
+        </div>
+        <div>
+          <h2>Empresa</h2>
+          <a href="public/empresa.html">Empresa</a>
+          <a href="public/equipo.html">Equipo</a>
+          <a href="public/socios.html">Socios</a>
+        </div>
+        <div>
+          <h2>Ayuda</h2>
+          <a href="public/faq.html">Preguntas frecuentes</a>
+          <a href="public/contacto.html">Contacto</a>
+          <a href="public/legal.html">Aviso legal y privacidad</a>
+        </div>
+      </div>
+      <div class="wrap fine">
+        <span>© 2026 Traza · Proyecto académico</span><span>Grupo 2 · B2 · Universidad Francisco de Vitoria</span>
+      </div>
+    </footer>
+  </body>
+</html>

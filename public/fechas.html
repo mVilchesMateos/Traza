@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Las cuatro fechas de un archivo · Traza</title>
+    <meta name="description" content="Una copia puede parecer más reciente que su última modificación. Las marcas MACB ayudan a entender por qué.">
+    <meta name="theme-color" content="#050f1b">
+    <link rel="icon" href="../images/traza.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script defer src="../js/menu.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
+        <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
+        <nav id="menu" aria-label="Principal">
+          <a href="producto.html">Producto</a>
+          <a href="empresa.html">Empresa</a>
+          <a href="equipo.html">Equipo</a>
+          <a href="blog.html" class="section-active">Blog</a>
+          <a href="socios.html">Socios</a>
+          <a href="faq.html">FAQ</a>
+        </nav>
+        <a class="btn contact" href="contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="intro">
+        <div class="wrap">
+          <p class="label">Cuaderno forense · Guía técnica</p>
+          <h1>Las cuatro fechas de un archivo</h1>
+          <p class="lead">Una copia puede parecer más reciente que su última modificación. Las marcas MACB ayudan a entender por qué.</p>
+        </div>
+      </section>
+      <article class="read block">
+        <img src="../images/fechas.svg" class="illustration" alt="">
+        <p>Imagina que redactas un informe el lunes y lo copias a otro disco el miércoles. Según el sistema, la copia puede mostrar el miércoles como fecha de creación y el lunes como última modificación. Las dos fechas pueden ser correctas.</p>
+        <h2>Qué significa MACB</h2>
+        <p><b>M</b> corresponde a la modificación del contenido. <b>A</b> registra el acceso cuando el sistema lo actualiza. <b>C</b> indica un cambio de estado o de metadatos. <b>B</b> designa la creación del objeto en el sistema de archivos. No todos los sistemas guardan las cuatro marcas ni las actualizan del mismo modo.</p>
+        <h2>Una hora de diferencia</h2>
+        <p>Si un servidor marca las 08:40 UTC y un portátil las 09:40 en UTC+1, ambos señalan el mismo instante. Ordenar las horas tal como aparecen en pantalla introduciría una separación ficticia de sesenta minutos.</p>
+        <p>Para poder revisar el cálculo, conservamos el valor original con su zona y añadimos una columna común en UTC. Cuando falta la zona, dejamos la incertidumbre por escrito antes de relacionar ese evento con otro.</p>
+        <p class="note sources"><b>Fuentes</b><br>Grupo 2, memoria de la Práctica 1, § 3.2.2, pp. 5–6. <a href="https://www.nist.gov/publications/digital-investigation-techniques-nist-scientific-foundation-review">NIST IR 8354, Digital Investigation Techniques</a>.</p>
+        <div class="actions">
+          <a class="btn outline" href="blog.html">Volver al blog</a>
+          <a class="btn primary" href="demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.7v14.6L19 12z"/></svg>Probar la demo</a>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
+          <p>Custodia de evidencias digitales</p>
+        </div>
+        <div>
+          <h2>Producto</h2>
+          <a href="producto.html">Producto</a>
+          <a href="demo.html">Demo interactiva</a>
+          <a href="blog.html" class="section-active">Blog</a>
+        </div>
+        <div>
+          <h2>Empresa</h2>
+          <a href="empresa.html">Empresa</a>
+          <a href="equipo.html">Equipo</a>
+          <a href="socios.html">Socios</a>
+        </div>
+        <div>
+          <h2>Ayuda</h2>
+          <a href="faq.html">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="legal.html">Aviso legal y privacidad</a>
+        </div>
+      </div>
+      <div class="wrap fine">
+        <span>© 2026 Traza · Proyecto académico</span><span>Grupo 2 · B2 · Universidad Francisco de Vitoria</span>
+      </div>
+    </footer>
+  </body>
+</html>
