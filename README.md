@@ -4,17 +4,17 @@
 **Entrega individual autorizada · Marta Vilches Mateos**  
 Fundamentos de la Ingeniería Informática · 1.º, Grupo 2, B2 · Universidad Francisco de Vitoria
 
-Traza propone una forma de seguir el recorrido de una evidencia digital. Desde la [portada](index.html) se puede abrir el caso de un portátil, comparar dos copias de un registro y redactar un hallazgo. Todo funciona en el navegador.
+Traza es un programa por suscripción para peritos informáticos y equipos de seguridad que investigan posibles fugas de datos. En la [portada](index.html) se puede ver cómo cambia un informe al añadir un segundo registro. La [demo](public/demo.html) permite comparar las copias de cada expediente y descargar las conclusiones.
 
 | Datos de entrega | Estado del prototipo |
 | --- | --- |
 | Repositorio de la práctica | [mVilchesMateos/Traza](https://github.com/mVilchesMateos/Traza) |
-| GitHub Pages | Dirección prevista `https://mvilchesmateos.github.io/Traza/`. Pendiente de publicación y comprobación. |
+| GitHub Pages | Dirección prevista `https://mvilchesmateos.github.io/Traza/`. Pendiente de verificar tras la publicación. |
 | Acceso del profesor | Comprobar el acceso de `hectormolgar` antes de la entrega. |
-| Perfiles | El organigrama muestra los cuatro perfiles de la startup. Esta versión utiliza iniciales como imagen provisional. |
+| Perfiles | La maqueta conserva los cuatro perfiles de la startup y sus avatares provisionales. |
 | Historial | El historial para Canvas se exportará desde este repositorio al finalizar el desarrollo. |
 
-Para probar la web en local, abre `index.html`. La demo incluye el caso EV-024 y funciona sin instalar paquetes. La [guía de entrega](docs/entrega.md) reúne las comprobaciones y los pasos para generar el ZIP de Canvas.
+Para probar la web en local, abre `index.html`. La demo incluye tres casos ficticios y funciona sin instalar paquetes. La [guía de entrega](docs/entrega.md) reúne las comprobaciones y los pasos para generar el ZIP de Canvas.
 
 ## 1. Diseño del producto
 
@@ -34,9 +34,25 @@ Traza se dirige a peritos y equipos pequeños de respuesta a incidentes. La prop
 
 ### Qué puede probar un usuario
 
-En [EV-024](public/demo.html), el portátil registra la conexión de un USB, la apertura de la carpeta Clientes y la retirada del dispositivo. Entre las muestras A y B cambia la hora de apertura. A coincide con la referencia. B se descarta para este ejercicio. Una alteración del registro no permite conocer por sí sola el motivo del cambio.
+La demo plantea tres encargos. El perito elige una copia y Traza compara su huella con la del original. Una vez localizada la copia coincidente, el perito puede incorporar una segunda fuente para responder a la pregunta de la empresa.
 
-La copia verificada permite elegir una conclusión. El ejercicio explica cada respuesta y habilita la descarga de un informe de texto cuando la formulación se ajusta a los datos. El registro carece de información suficiente para confirmar o descartar una transferencia.
+| Expediente | Copia coincidente | Qué añade el segundo registro | Qué queda por saber |
+| --- | --- | --- | --- |
+| [EV-024 · USB](public/demo.html?caso=usb) | A, 08:43 | La transferencia de `clientes.xlsx` a USB-16 terminó a las 08:45. | Quién hizo la copia. |
+| [EV-031 · Correo](public/demo.html?caso=correo) | B, 11:22 | El servidor rechazó M-84 a las 11:24, aunque se había guardado en Enviados. | Si hubo otro envío del contrato. |
+| [EV-042 · Enlace](public/demo.html?caso=nube) | A, 15:10 | Hubo una vista previa a las 15:14. El portal no registraba las descargas. | Si se descargó una copia. |
+
+El informe identifica la fuente de cada hecho y separa las observaciones del analista. El resumen se puede imprimir o guardar en PDF desde el navegador. El archivo de texto añade las huellas, la custodia y los datos de las muestras.
+
+### Decisiones de producto y experiencia de usuario
+
+La primera portada hablaba de organizar pruebas digitales. Durante la revisión surgió una duda concreta sobre la actividad de la empresa. ¿Se contrata a alguien para investigar o se compra una herramienta? La nueva portada presenta el software, el público al que va dirigido y el precio mensual. Un usuario puede probarlo con datos de muestra antes de consultar un plan.
+
+El [recorrido del caso del USB](public/producto.html#como-funciona) sigue una pregunta desde el encargo hasta la entrega. Cada paso muestra el documento que lo respalda, desde la ficha de recepción hasta el extracto del informe. En la portada, la cronología y el extracto comparten el mismo caso y las mismas fuentes. Al quitar el registro de transferencias desaparece la afirmación de que se copió el archivo.
+
+En la primera demo se elegía la respuesta de un cuestionario. Ahora el visitante actúa sobre la prueba y ve cambiar la cronología. El correo se incluyó para mostrar que una segunda fuente puede desmentir la primera impresión. El enlace público sirve para explicar por qué a veces sigue faltando información. El estado del informe se expresa con palabras y color para que se entienda incluso al imprimir en blanco y negro.
+
+Para evaluar el diseño con usuarios, se propone enseñar la portada durante diez segundos y preguntar qué se vende, quién lo usaría y para qué. Después, se puede pedir que localicen la fuente del rechazo del correo sin darles instrucciones. Aún no se ha hecho esa prueba con usuarios externos.
 
 **Límite del prototipo.** La web corporativa muestra las funciones previstas de un servicio comercial. La demo es local, no custodia archivos reales y carece de cuentas, permisos y registro inalterable. En una versión operativa harían falta un sistema de identificación, autorizaciones por caso, almacenamiento protegido, una referencia de confianza independiente, auditoría y revisión profesional.
 
@@ -50,23 +66,36 @@ Proponemos una suscripción mensual por equipo. La variable de precio es el volu
 | Equipo | 89 € | 5 | 25 |
 | Laboratorio | 219 € | 15 | 100 |
 
-Las cuotas financiarían mantenimiento, alojamiento seguro, formación y soporte. Como ejemplo, diez suscripciones individuales y cinco de equipo generarían 735 € al mes antes de costes. Para saber si la propuesta es sostenible habría que medir el gasto por expediente y las horas de atención. Los precios son hipótesis, no ventas realizadas.
+La [calculadora](public/producto.html#planes) recomienda la cuota más económica que cubra a la vez los usuarios y los casos. Un laboratorio de cinco personas con 26 expedientes supera el límite de Equipo. Un perito con cinco casos puede seguir en Individual. La cuota de Equipo repartida entre cinco personas equivale a 17,80 € al mes por persona.
+
+#### ¿En qué condiciones se cubrirían los costes?
+
+El siguiente ejercicio utiliza importes supuestos para poner a prueba los precios. No hay clientes, ventas ni presupuestos reales. Se estiman 4 €, 19 € y 49 € de coste variable al mes por suscripción, respectivamente, para cubrir el uso de infraestructura y el tiempo de atención. El importe más alto contempla también repartir el coste de la formación inicial a lo largo de la suscripción.
+
+| Ejemplo de cartera | Ingresos al mes | Costes variables | Margen antes de gastos fijos |
+| --- | ---: | ---: | ---: |
+| 10 individuales | 290 € | 40 € | 250 € |
+| 5 equipos | 445 € | 95 € | 350 € |
+| 1 laboratorio | 219 € | 49 € | 170 € |
+| **16 suscripciones** | **954 €** | **184 €** | **770 €** |
+
+Si durante un piloto se destinan 2.800 € mensuales a desarrollo, mantenimiento y administración, tres carteras iguales dejarían un déficit de 490 €. Con cuatro carteras, 64 suscripciones, sobrarían 280 € al mes. Bastarían 5 € más de coste por suscripción para convertir ese saldo en una pérdida de 40 €. Antes de fijar las tarifas habría que medir el almacenamiento por caso y el tiempo de soporte. El piloto presupone dedicación parcial y no cubre cuatro salarios a jornada completa.
 
 ## 2. Mapa y arquitectura de navegación
 
 ![Mapa de navegación de Traza, desde Inicio a las secciones, los perfiles y los artículos](docs/mapa.svg)
 
-El mapa se preparó antes de programar la interfaz. Producto conduce a la demo y a los planes. Estos abren Contacto con el motivo seleccionado. Desde Equipo se entra en las cuatro páginas personales y desde Blog en los tres artículos. El pie da acceso a los textos legales desde cualquier página.
+El mapa se preparó antes de programar la interfaz. La cabecera actual da acceso directo a la demo. Precios conduce al cálculo de la cuota y a los planes. Estos abren Contacto con el motivo seleccionado. Desde Equipo se entra en las cuatro páginas personales y desde Blog en los tres artículos. El pie da acceso a los textos legales desde cualquier página.
 
 | Ruta | Finalidad |
 | --- | --- |
 | `index.html` | Punto de entrada en la raíz y acceso al caso de ejemplo. |
-| `public/producto.html`, `public/demo.html` | Problema, funcionalidades, aplicaciones, planes y caso EV-024. |
+| `public/producto.html`, `public/demo.html` | Proceso, simulador de cuotas, planes y tres expedientes de muestra. |
 | `public/empresa.html`, `public/equipo.html` | Historia, misión, visión, objetivos, negocio y organigrama. |
 | `public/laura.html`, `public/rodrigo.html`, `public/gema.html`, `public/marta.html` | Biografía académica, currículum breve y responsabilidades propuestas. |
 | `public/blog.html`, `public/btk.html`, `public/silk-road.html`, `public/fechas.html` | Índice y artículos con fuentes. |
 | `public/socios.html`, `public/contacto.html`, `public/faq.html`, `public/legal.html` | Empresas reales, formulario, preguntas frecuentes y condiciones de uso. |
-| `css/estilos.css`, `js/` | Estilos compartidos y lógica del menú, el formulario y el ejercicio. |
+| `css/estilos.css`, `js/` | Estilos compartidos, expedientes, menú, verificación, cálculo de cuotas, formulario y búsqueda en preguntas frecuentes. |
 | `images/`, `fonts/`, `docs/` | Ilustraciones, tipografía con su licencia, mapa y guía. |
 | `LICENSE`, `.gitignore`, `.nojekyll` | Licencia MIT del código, exclusión de archivos locales y publicación estática directa. |
 
@@ -89,9 +118,11 @@ Para trasladar el organigrama a una práctica individual, Marta asume la definic
 
 - **HTML5.** Las 17 páginas son documentos independientes. Los enlaces y el contenido principal siguen disponibles sin ejecutar scripts. Los elementos `details` y `summary` resuelven las preguntas desplegables.
 - **CSS.** Una hoja global define variables de color, rejillas, componentes y consultas de medios. El organigrama cambia de distribución horizontal a vertical sin variar el orden de lectura. DM Sans se sirve desde el repositorio.
-- **JavaScript.** Los archivos se cargan con `defer`. El menú actualiza `aria-expanded`. Contacto usa `preventDefault()`, valida el texto sin espacios laterales, señala el primer error y muestra una confirmación local.
+- **JavaScript.** Los archivos se cargan con `defer`. El menú actualiza `aria-expanded`. Los datos ficticios están en `js/casos.js` y la lógica que comparten portada y demo, en `js/expediente.js`. Al elegir otro caso se vuelven a generar la cronología y el informe. El enlace `?caso=correo&registro=correo` conserva la elección del caso de correo con ambas fuentes. Las notas del usuario no se incluyen en la dirección.
+- **Formularios.** En `js/planes.js`, `find` selecciona el primer plan que cubre los dos límites, ordenados por precio. Los datos fuera de catálogo dan paso a una consulta. En `js/contacto.js` el parámetro del plan se contrasta con las opciones admitidas. El formulario enfoca el primer error y simula la confirmación localmente. La búsqueda de `js/preguntas.js` normaliza los acentos para que «verificacion» encuentre «verificación».
+
 - **Web Crypto.** `TextEncoder` convierte la muestra en bytes UTF-8. `crypto.subtle.digest` calcula SHA-256 de forma asíncrona. Cada byte se presenta con dos dígitos hexadecimales. Si falta esa API, la interfaz informa de la comparación de valores precalculados exclusivamente para estas muestras fijas.
-- **Descarga.** Un `Blob` reúne el texto y una URL temporal permite guardarlo. La página libera la URL tras iniciar la descarga.
+- **Descarga.** Un `Blob` reúne el texto y una URL temporal permite guardarlo. La página libera la URL tras iniciar la descarga. El texto libre se escribe en la vista previa con `textContent` para que se muestre como texto. La nota se borra al cambiar de caso, de copia o al reiniciar.
 - **Git y documentación.** Se ha separado el código en etapas de trabajo y se usa Markdown para revisar el DDD con las mismas herramientas que el código. Los HTML se prepararon con una plantilla local para mantener una cabecera común. El resultado se edita directamente, sin compilación. Se utilizó un navegador Chromium para las pruebas.
 
 Un aprendizaje concreto es que la respuesta de una función asíncrona puede llegar cuando el usuario ya ha cambiado de muestra. La variable `version` permite comprobar si el resultado todavía corresponde a la vista activa. También hay que distinguir la validación local de un envío real y la hora del suceso de la hora de recepción de una evidencia.
@@ -111,19 +142,30 @@ Los enlaces remiten a empresas del sector. No hay acuerdos, patrocinios ni integ
 
 Primero se identificaron los apartados de la memoria que podían convertirse en funciones. Después se trazó el mapa, se construyó la portada y se añadió la comparación de registros. Las siguientes etapas incorporaron la empresa y las fichas, el cuaderno de casos, el formulario y las pruebas. El historial local del prototipo recoge esas etapas bajo la identidad del asistente.
 
-En esta primera versión, la demo permite verificar una copia del registro del portátil. El usuario elige una conclusión y puede descargar el resultado. Una de las decisiones de diseño ha sido mantener el informe bloqueado hasta que la copia coincida con la referencia y el usuario haya identificado qué hechos acredita el registro.
+La pregunta que guio la revisión de la web fue qué podía averiguar una empresa con Traza. A partir de esa duda se revisaron la portada, la explicación del producto y la demo del USB. El mismo caso permite comprobar si el texto de la web, el comportamiento de los botones y el informe descargado coinciden cuando se añade o se retira la segunda prueba. En la modalidad individual, este recorrido sirve para revisar en conjunto el contenido, el diseño y el funcionamiento del programa.
 
 ## 7. Problemas encontrados y comprobaciones
 
 | Problema | Solución aplicada y forma de comprobarla |
 | --- | --- |
 | Las páginas secundarias están un nivel por debajo del inicio. Una ruta desde la raíz del dominio fallaría bajo el nombre del repositorio. | Se han utilizado rutas relativas y se ha revisado el destino de cada enlace, recurso y ancla interna. |
-| Un cambio de muestra podía dejar una conclusión anterior habilitada. | Cada selección invalida el resultado previo, desmarca las respuestas y bloquea la exportación. |
+| Un cambio de muestra podía dejar una conclusión anterior habilitada. | Cada selección invalida el resultado previo, oculta el informe y bloquea la exportación. |
 | Los valores SHA-256 son más anchos que algunas pantallas. | Se permite el salto dentro de la cadena sin recortar el valor. El caso pasa a una columna en pantallas estrechas. |
-| La memoria contiene nombres, pero no fotografías ni perfiles verificados. | Se usan iniciales provisionales. Cada perfil contiene dos comentarios para localizar los datos que debe completar su titular. |
+| La memoria contiene nombres, pero no fotografías ni perfiles verificados. | La maqueta utiliza avatares de *Tomb Raider* identificados como tales. Hay que sustituirlos por fotografías reales y completar los enlaces antes de entregar la práctica. |
 | Una confirmación genérica podría hacer creer que se envió un correo. | El botón indica que se simula el envío y el mensaje indica qué ha ocurrido con los datos. |
 
-Se han comprobado las 17 páginas y 460 referencias internas. En el navegador se probaron la portada de escritorio, el menú móvil, el cambio de copia, las dos verificaciones, la respuesta incorrecta y la correcta, la descarga, el reinicio y la validación del formulario con el plan Equipo. La prueba en el dominio público de GitHub Pages queda pendiente.
+Se revisaron las 17 páginas, sus 531 referencias internas y los ocho destinos externos de la web. Las seis muestras coinciden con sus respectivas huellas precalculadas. Se comprobaron las dos cronologías de cada expediente y 1.616 combinaciones de la calculadora, de 1 a 16 personas y de 1 a 101 casos. Queda por comprobar la versión desplegada en GitHub Pages.
+
+| Prueba en el navegador | Resultado observado |
+| --- | --- |
+| Portada a 320, 390 y 920 píxeles, demo a 360 y planes a 320 | El contenido principal sigue visible. La demo y los planes se reorganizan en una columna en móvil. |
+| Añadir y quitar el registro de accesos en el extracto de la portada | La vista previa de las 15:14 solo aparece al incorporar el registro. En ningún momento se afirma que alguien descargara el archivo. |
+| Abrir el correo desde la portada con la segunda fuente activa | Tras descartar A y comprobar B aparece el rechazo del mensaje sin tener que volver a añadir la fuente. |
+| Escribir una nota y cambiar de expediente | La nota anterior desaparece. Se exige una nueva verificación. |
+| Descargar en los tres casos y reiniciar el del USB | Se inicia la descarga en cada caso. El reinicio oculta el informe y devuelve la selección a A. |
+| Cambiar de 5 a 6 casos para una persona | La cuota pasa de 29 € a 89 €. Con 16 personas se ofrece consultar una ampliación. |
+| Abrir el contacto desde Equipo | Se conserva el plan. Saltan avisos si faltan datos y una solicitud válida se confirma sin enviar nada. |
+| Buscar «verificacion» en Ayuda | Se encuentra la pregunta aunque se omita la tilde. |
 
 ## 8. Conclusiones
 
@@ -131,11 +173,17 @@ El ejercicio resulta útil cuando el usuario ve que puede verificar la copia y s
 
 Las páginas estáticas facilitan la revisión del código y la ejecución sin conexión. A cambio, cada modificación de la barra de navegación exige revisar todas las páginas y el navegador no ofrece las garantías de un depósito forense. Antes de ampliar el producto convendría observar un relevo entre dos usuarios y comprobar qué parte de la ficha necesitan consultar de nuevo.
 
-La memoria conjunta de la primera práctica proporcionó el caso de la memoria USB. En el desarrollo individual de la web, la principal dificultad consiste en explicar la diferencia entre verificar una copia del registro y demostrar que se produjo una transferencia de datos.
+La colaboración en la primera práctica permitió reunir los casos de informática forense que sirven de base para Traza. En esta segunda práctica, el principal reto de trabajar de forma individual ha sido separar lo que conoce quien diseña el producto de lo que entiende una persona al abrir la web por primera vez. En el caso del USB, mostrar la diferencia entre abrir una carpeta y copiar un archivo permite explicar por qué hace falta consultar dos registros.
 
 ## 9. Procedencia y apoyo de IA
 
-El contenido parte de la memoria del Grupo 2, entregada el 16 de noviembre de 2026, especialmente §§ 3.2–3.5, y de las indicaciones de la Práctica 2. El caso EV-024, los precios y la marca son ficticios. El prototipo se ha generado con asistencia de IA para el diseño, la programación, las ilustraciones y la redacción inicial. El gráfico de disco duro procede de la portada de la memoria. La huella decorativa se generó para esta web. No se han generado retratos de los estudiantes.
+El contenido parte de la memoria del Grupo 2, entregada el 16 de noviembre de 2026, especialmente §§ 3.2–3.5, y de las indicaciones de la Práctica 2. Los tres expedientes, la marca y las hipótesis económicas son ficticios. El prototipo se ha generado con asistencia de IA para el diseño, la programación, las ilustraciones y la redacción inicial. La imagen de la sección de origen de la empresa procede de la portada de la memoria. La huella, la memoria USB, las imágenes del blog y el disco duro de la sección de producto se han generado para esta web. Los retratos con traje son avatares generados con IA. Se tomaron como referencia los personajes de los juegos indicados en cada ficha. Las instrucciones de la práctica exigen que la versión de entrega incluya fotografías reales aportadas por los estudiantes.
+
+Referencias visuales para los retratos
+
+- [Lara Croft, Tomb Raider (2013)](https://imgur.com/gallery/close-up-screenshot-taken-of-lara-crofts-face-on-pc-version-of-new-tomb-raider-on-max-settings-during-gameplay-gRyzxUT) y [Sam Nishimura](https://www.pinterest.com/pin/samantha-nishimura--582090320598363372/).
+- [Ana, Rise of the Tomb Raider](https://tenor.com/view/ana-croft-tomb-raider-rise-of-the-tomb-raider-i-love-her-gif-12252931140344976305).
+- [Jonah Maiava, Shadow of the Tomb Raider](https://www.mobygames.com/game/112862/shadow-of-the-tomb-raider/screenshots/windows/1117455/).
 
 Referencias de apoyo y documentación técnica
 

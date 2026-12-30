@@ -18,20 +18,25 @@
         <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
         <nav id="menu" aria-label="Principal">
           <a href="producto.html">Producto</a>
+          <a href="demo.html">Demo</a>
+          <a href="producto.html#planes">Precios</a>
           <a href="empresa.html">Empresa</a>
           <a href="equipo.html" class="section-active">Equipo</a>
           <a href="blog.html">Blog</a>
           <a href="socios.html">Socios</a>
-          <a href="faq.html">FAQ</a>
+          <a href="faq.html">Ayuda</a>
         </nav>
         <a class="btn contact" href="contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
       </div>
     </header>
     <main id="contenido">
-      <section class="intro">
+      <section class="intro profile-intro">
         <div class="wrap profile">
-          <!-- FOTO: sustituir el monograma por una fotografía real autorizada. Véase README.md. -->
-          <span class="avatar big" aria-hidden="true">MV</span>
+          <!-- FOTO: para la entrega, sustituir el avatar por una fotografía real autorizada y revisar el texto alternativo. -->
+          <figure class="portrait">
+            <img class="avatar big" src="../images/equipo/marta.webp" width="627" height="627" alt="Retrato de Lara Croft">
+            <figcaption>Avatar de Lara Croft · <i>Tomb Raider (2013)</i></figcaption>
+          </figure>
           <div>
             <p class="label">CPO · UX/UI</p>
             <h1>Marta Vilches Mateos</h1>
@@ -41,7 +46,7 @@
       </section>
       <section class="wrap block split align-top">
         <div>
-          <p class="label">Perfil</p>
+          <p class="label">Perfil profesional</p>
           <h2>¿Cómo se distingue un hallazgo de una hipótesis?</h2>
           <p>Marta estudia el Grado en Ingeniería Informática en la Universidad Francisco de Vitoria. Define cómo se presenta la información de cada expediente. En el caso de prueba, su área decide cuándo mostrar el resultado de la verificación y cómo explicar al usuario los límites del registro.</p>
           <h3 class="sub">Responsabilidades en Traza</h3>
@@ -62,10 +67,23 @@
             <dt>Investigación en equipo · 2026</dt>
             <dd>Coautoría de <i>Informática forense. Investigación de evidencias digitales y retos actuales</i>, Grupo 2 · B2.</dd>
             <dt>Proyecto académico</dt>
-            <dd>Traza · Producto y diseño. Funciones propuestas para la Práctica 2.</dd>
+            <dd>Traza · Producto y diseño. Proyecto universitario de investigación digital.</dd>
           </dl>
           <!-- PERFIL: añadir un enlace público verificado de GitHub o LinkedIn. -->
-          <a href="equipo.html">Volver al organigrama</a>
+          <div class="profile-actions">
+            <a href="equipo.html">Volver al organigrama</a>
+            <button type="button" class="btn outline" id="cv" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>Imprimir ficha</button>
+          </div>
+        </div>
+      </section>
+      <section class="cta contribution">
+        <div class="wrap spread">
+          <div>
+            <p class="label">Decisiones de producto y diseño</p>
+            <h2>Distinguir entre una sospecha y un hecho comprobado</h2>
+            <p>La primera versión de la portada hablaba de pruebas digitales sin explicar el problema del cliente. El nuevo ejemplo permite ver por qué abrir una carpeta y copiar un archivo son hechos distintos.</p>
+          </div>
+          <a class="btn outline" href="../index.html#ejemplo">Ver el ejemplo interactivo</a>
         </div>
       </section>
     </main>
@@ -73,11 +91,11 @@
       <div class="wrap foot">
         <div>
           <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
-          <p>Custodia de evidencias digitales</p>
+          <p>Software de investigación forense digital</p>
         </div>
         <div>
           <h2>Producto</h2>
-          <a href="producto.html">Producto</a>
+          <a href="producto.html">Cómo funciona</a>
           <a href="demo.html">Demo interactiva</a>
           <a href="blog.html">Blog</a>
         </div>

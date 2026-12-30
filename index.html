@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Traza · Custodia de evidencias digitales</title>
-    <meta name="description" content="Traza organiza la custodia de evidencias digitales para equipos de informática forense. Prueba una verificación SHA-256 y resuelve un caso de muestra.">
+    <title>Traza · Software para investigar fugas de datos</title>
+    <meta name="description" content="Investiga una posible fuga de datos con Traza. Prueba el programa con tres casos ficticios, descarga el informe y consulta los precios por equipo.">
     <meta name="theme-color" content="#050f1b">
     <link rel="icon" href="images/traza.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/estilos.css">
     <script defer src="js/menu.js"></script>
+    <script defer src="js/casos.js"></script>
+    <script defer src="js/expediente.js"></script>
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -18,11 +20,13 @@
         <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
         <nav id="menu" aria-label="Principal">
           <a href="public/producto.html">Producto</a>
+          <a href="public/demo.html">Demo</a>
+          <a href="public/producto.html#planes">Precios</a>
           <a href="public/empresa.html">Empresa</a>
           <a href="public/equipo.html">Equipo</a>
           <a href="public/blog.html">Blog</a>
           <a href="public/socios.html">Socios</a>
-          <a href="public/faq.html">FAQ</a>
+          <a href="public/faq.html">Ayuda</a>
         </nav>
         <a class="btn contact" href="public/contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
       </div>
@@ -31,106 +35,101 @@
       <section class="hero">
         <div class="wrap stage">
           <div class="hero-copy">
-            <p class="label">Informática forense</p>
-            <h1>Cada archivo<br><em>deja un rastro.</em></h1>
-            <p class="lead">Registra la cadena de custodia, verifica la integridad de cada evidencia digital y reconstruye lo ocurrido en una línea de tiempo.</p>
+            <p class="label">Para peritos y equipos de seguridad</p>
+            <h1>Software para<br> investigar<br> <em>fugas de datos</em></h1>
+            <p class="lead">¿Alguien se llevó una copia de un archivo de la empresa? Traza reúne los registros que aporta el perito, ordena las acciones por hora y muestra en un informe qué se puede demostrar.</p>
             <div class="actions">
-              <a class="btn primary" href="public/demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.7v14.6L19 12z"/></svg>Probar la demo</a>
-              <a class="btn outline" href="public/producto.html">Ver producto</a>
+              <a class="btn primary" href="public/demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path fill="currentColor" stroke="none" d="M10 7.5v9l6.5-4.5z"/></svg>Probar la demo</a>
+              <a class="btn outline" href="public/producto.html">Cómo funciona</a>
             </div>
+            <p class="tarifa"><a href="public/producto.html#planes">Desde <strong>29 € al mes</strong></a> · Prueba sin registro</p>
           </div>
-          <div class="visual" aria-hidden="true">
-            <img src="images/huella.webp" width="1312" height="1199" alt="" fetchpriority="high">
-            <span class="mark up"></span><span class="mark down"></span>
-            <span class="tag code">ID &nbsp; EV-024</span>
-            <span class="tag check">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></svg>
-            SHA-256</span>
-          </div>
+          <figure class="evidence-art">
+            <img src="images/usb.webp" width="1254" height="1254" alt="Memoria USB del caso de ejemplo, con los circuitos a la vista." fetchpriority="high">
+            <figcaption><a href="#ejemplo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5M2 12h20"/></svg><span>EV-024 <b>Investigar el USB</b></span></a></figcaption>
+          </figure>
         </div>
       </section>
-      <section class="strip" aria-label="Funciones principales">
-        <div class="wrap">
-          <div class="features">
-            <div class="feature">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8 3-3a5 5 0 0 1 7 7l-3 3a5 5 0 0 1-7 0M15 16l-3 3a5 5 0 0 1-7-7l3-3a5 5 0 0 1 7 0"/></svg>
-              <div>
-                <h3>Cadena de custodia</h3>
-                <p>Consulta quién tuvo cada archivo, cuándo y para qué.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5z"/><path d="m8.3 11.6 2.5 2.6 5-5"/></svg>
-              <div>
-                <h3>Integridad verificable</h3>
-                <p>Compara la huella SHA-256 de una copia con la de referencia.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>
-              <div>
-                <h3>Cronología del caso</h3>
-                <p>Ordena los hechos y vuelve a la fuente de cada hallazgo.</p>
-              </div>
-            </div>
-          </div>
+      <section id="ejemplo" class="tint">
+        <div class="wrap examples">
+          <div class="spread">
+            <h2>Traza en acción</h2>
+            <div class="casos" role="group" aria-label="Elige un caso de ejemplo" hidden>
+          <button type="button" data-caso="usb" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V4m-3 3 3-4 3 4M7 10v3l5 3m5-7v2l-5 3"/><circle cx="7" cy="9" r="1.5"/><path d="M15.5 6h3v3h-3z"/><circle cx="12" cy="19" r="2"/></svg>Memoria USB</button>
+          <button type="button" data-caso="correo" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Correo externo</button>
+          <button type="button" data-caso="nube" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18H6a4.5 4.5 0 0 1-.5-9 6.7 6.7 0 0 1 13 1A4 4 0 1 1 18 18H7Z"/></svg>Enlace compartido</button>
         </div>
-      </section>
-      <section class="wrap block split">
-        <div>
-          <p class="label">Caso de muestra</p>
-          <h2>¿Qué pasó al conectar el USB?</h2>
-          <p>Un portátil registró una conexión USB y la apertura de una carpeta de clientes. ¿Basta para afirmar que alguien copió los archivos?</p>
-          <p>Revisa los registros del caso y decide qué puedes incluir en el informe.</p>
-          <a class="btn primary" href="public/demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5q0-2 2-2h6l3 3h7q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 10h20"/></svg>Abrir el caso EV-024</a>
-        </div>
-        <div class="casebox">
-          <div class="spread small">
-            <b>EV-024 / Registro de custodia</b><span>UTC</span>
           </div>
-          <ol class="timeline">
-            <li>
-              <time>09:12</time>
-              <div>
-                <b>Recepción del registro</b>
-                <p>Soporte entrega el archivo de actividad del portátil.</p>
+          <div class="split">
+            <div class="case-brief">
+              <p class="label" id="id-caso">Caso de ejemplo · EV-024</p>
+              <h2 id="pregunta">¿Se copió la lista de clientes a un USB?</h2>
+              <p id="encargo">El equipo de ventas avisa de que alguien conectó una memoria USB a su portátil. La empresa quiere saber si se llevó una copia de clientes.xlsx.</p>
+              <p id="pista">El portátil anota cuándo se abre la carpeta Clientes. Añade el registro de transferencias para comprobar si se escribió algún archivo en esa memoria.</p>
+              <a class="btn outline" href="public/demo.html" id="probar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12h20m-11 0v2h2v-2"/></svg>Abrir el caso completo</a>
+            </div>
+            <article class="window" aria-label="Vista del expediente">
+            <div class="window-bar">
+              <span><img src="images/traza.svg" width="21" height="21" alt="">Traza</span>
+              <span id="fuentes">1 fuente · Hora UTC</span>
+            </div>
+            <div class="file">
+              <h3 id="soporte">Portátil PT-07</h3>
+              <ol class="events" id="sucesos">
+                <li><time>08:40</time>Se conecta la memoria USB-16 al portátil.</li>
+                <li><time>08:43</time>Se abre la carpeta Clientes.</li>
+                <li><time>08:51</time>Se retira la memoria USB-16.</li>
+              </ol>
+              <div class="finding" role="status">
+                <strong id="titular">Falta una prueba</strong>
+                <p id="hallazgo">Abrir la carpeta no demuestra que se copiara el archivo.</p>
               </div>
-            </li>
-            <li>
-              <time>09:24</time>
-              <div>
-                <b>Verificación de la copia</b>
-                <p>El laboratorio compara las huellas SHA-256.</p>
-              </div>
-            </li>
-            <li>
-              <time>10:05</time>
-              <div>
-                <b>Revisión de los accesos</b>
-                <p>El equipo de análisis contrasta los eventos.</p>
-              </div>
-            </li>
-          </ol>
+              <button type="button" class="add-proof" id="segunda" aria-controls="sucesos hallazgo" hidden>Añadir registro de transferencias</button>
+              <noscript><p>El registro de transferencias confirma que a las 08:45 se copió clientes.xlsx al USB. Activa JavaScript para explorar los demás casos.</p></noscript>
+            </div>
+          </article>
+          </div>
         </div>
       </section>
       <section class="light">
         <div class="wrap block split">
-          <div>
-            <p class="label">Cuaderno forense</p>
-            <h2>Lo que cuenta un disquete.</h2>
-            <p>En 2005, los metadatos de un documento dieron una pista a quienes investigaban el caso BTK. ¿Qué hacía falta para confirmarla?</p>
-            <a class="btn outline" href="public/btk.html">Leer el caso</a>
+          <div class="audit-copy">
+            <p class="label">El resultado</p>
+            <h2>¿Qué recibe la empresa?</h2>
+            <p>Un informe que responde a su pregunta. Cada hecho lleva la hora y el nombre del registro que lo respalda. Si faltan datos, el perito puede indicar qué habría que consultar para salir de dudas.</p>
+            <p>El perito revisa el borrador, añade sus observaciones y puede guardar un resumen en PDF. Para que un compañero compruebe el análisis, también puede descargar los registros y los códigos de verificación en un archivo de texto.</p>
+            <a class="btn outline" href="public/producto.html#como-funciona">Ver la investigación paso a paso</a>
           </div>
-          <a class="art" href="public/btk.html" aria-label="Leer el artículo sobre BTK"><img src="images/btk.svg" loading="lazy" alt="Ilustración de un disquete en una cuadrícula de análisis"></a>
+          <div class="paper-preview">
+            <div class="sheet-head"><b>Traza</b><span id="extracto-id">Extracto · EV-024</span></div>
+            <div aria-live="polite" aria-atomic="true">
+              <h3 id="extracto-titulo">Copia confirmada</h3>
+              <p id="extracto-uno"><strong>08:43</strong> Se abre la carpeta Clientes.<small>Actividad del portátil</small></p>
+              <p id="extracto-dos"><strong>08:45</strong> El portátil copia clientes.xlsx a USB-16.<small>Transferencias USB</small></p>
+              <p class="limit"><b id="extracto-clave">Qué queda por aclarar</b><br><span id="extracto-limite">Los registros no identifican a la persona que hizo la copia.</span></p>
+            </div>
+            <button type="button" class="cambiar-fuente" id="contrastar" aria-controls="extracto-titulo extracto-dos extracto-limite" hidden>Comparar con otra fuente</button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block journal">
+        <div class="spread">
+          <h2>Cuaderno forense</h2>
+          <a href="public/blog.html">Ver el blog</a>
+        </div>
+        <div class="journal-links">
+          <a href="public/btk.html"><img src="images/btk.webp" width="836" height="471" loading="lazy" alt=""><span><small>Caso real</small>BTK y la pista del disquete</span></a>
+          <a href="public/silk-road.html"><img src="images/silk-road.webp" width="836" height="471" loading="lazy" alt=""><span><small>Caso real</small>Silk Road y el portátil abierto</span></a>
+          <a href="public/fechas.html"><img src="images/fechas.webp" width="836" height="470" loading="lazy" alt=""><span><small>Guía técnica</small>Las cuatro fechas de un archivo</span></a>
         </div>
       </section>
       <section class="cta">
         <div class="wrap spread">
           <div>
-            <h2>¿Cómo trabajáis con las evidencias?</h2>
-            <p>Elige un plan según los casos que gestiona tu equipo.</p>
+            <h2>¿Cuántos casos llevas a la vez?</h2>
+            <p>Indica cuántos sois y cuántos expedientes tenéis abiertos para calcular vuestra cuota.</p>
           </div>
-          <a class="btn primary" href="public/producto.html#planes">Consultar planes</a>
+          <a class="btn primary" href="public/producto.html#planes">Calcular mi cuota</a>
         </div>
       </section>
     </main>
@@ -138,11 +137,11 @@
       <div class="wrap foot">
         <div>
           <a class="brand" href="index.html" aria-label="Traza, inicio"><img src="images/traza.svg" width="41" height="41" alt="">Traza</a>
-          <p>Custodia de evidencias digitales</p>
+          <p>Software de investigación forense digital</p>
         </div>
         <div>
           <h2>Producto</h2>
-          <a href="public/producto.html">Producto</a>
+          <a href="public/producto.html">Cómo funciona</a>
           <a href="public/demo.html">Demo interactiva</a>
           <a href="public/blog.html">Blog</a>
         </div>

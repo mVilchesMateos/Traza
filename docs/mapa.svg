@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="580" viewBox="0 0 1360 580" role="img" aria-labelledby="tit desc">
-<title id="tit">Mapa de navegación de Traza</title><desc id="desc">Inicio enlaza con las áreas de producto, empresa, equipo y sus cuatro perfiles, artículos, socios, contacto, preguntas y textos legales.</desc>
+<title id="tit">Mapa de navegación de Traza</title><desc id="desc">Inicio enlaza con los tres casos, el simulador de precios y las áreas de producto, empresa, equipo y sus cuatro perfiles, artículos, socios, contacto, preguntas y textos legales.</desc>
 <style>text{font-family:Arial,sans-serif;fill:#d7e5ef;font-size:18px}.bold{font-weight:bold;fill:#51f2dd;font-size:21px}.root{fill:#051425;font-size:22px;font-weight:bold}path{stroke:#538091;fill:none;stroke-width:1.75}</style>
 <rect width="1360" height="580" fill="#061321" rx="14"/>
 <text x="35" y="52" class="bold">Traza / Mapa de navegación</text>
 <rect x="565" y="56" width="230" height="55" rx="8" fill="#47ead3"/><text x="680" y="91" text-anchor="middle" class="root">Inicio · index.html</text>
 <path d="M680 111V144M110 144H1250"/>
 <path d="M110 144V177 M27 231V324"/><rect x="22" y="177" rx="7" width="176" height="54" fill="#0d2b3a"/><text x="110" y="211" class="bold" text-anchor="middle">Producto</text>
-<path d="M27 269h12"/><text x="44" y="275" style="font-size:17px">Demo interactiva</text>
-<path d="M27 324h12"/><text x="44" y="330" style="font-size:17px">Planes y precios¹</text>
+<path d="M27 269h12"/><text x="44" y="275" style="font-size:17px">Demo · 3 casos</text>
+<path d="M27 324h12"/><text x="44" y="330" style="font-size:17px">Cuota y planes¹</text>
 <path d="M300 144V177 M217 231V324"/><rect x="212" y="177" rx="7" width="176" height="54" fill="#0d2b3a"/><text x="300" y="211" class="bold" text-anchor="middle">Empresa</text>
 <path d="M217 269h12"/><text x="234" y="275" style="font-size:17px">Origen y misión¹</text>
 <path d="M217 324h12"/><text x="234" y="330" style="font-size:17px">Organización¹</text>
@@ -27,7 +27,7 @@
 <path d="M977 269h12"/><text x="994" y="275" style="font-size:17px">Formulario local¹</text>
 <path d="M977 324h12"/><text x="994" y="330" style="font-size:17px">Solicitud de demo¹</text>
 <path d="M1250 144V177 M1167 231V324"/><rect x="1162" y="177" rx="7" width="176" height="54" fill="#0d2b3a"/><text x="1250" y="211" class="bold" text-anchor="middle">Ayuda y legal</text>
-<path d="M1167 269h12"/><text x="1184" y="275" style="font-size:17px">FAQ</text>
+<path d="M1167 269h12"/><text x="1184" y="275" style="font-size:17px">Buscador y FAQ</text>
 <path d="M1167 324h12"/><text x="1184" y="330" style="font-size:17px">Aviso y privacidad</text>
 <path d="M34 480H1326"/><text x="35" y="519">¹ Sección de la misma página.    ² Enlace externo.    Las demás entradas son páginas propias.</text>
-<text x="35" y="551">La cabecera y el pie enlazan las áreas principales. El logotipo conduce siempre al inicio.</text></svg>
+<text x="35" y="551">La cabecera da acceso directo a la demo y a los precios. El logotipo conduce al inicio.</text></svg>

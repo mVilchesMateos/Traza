@@ -22,3 +22,26 @@ document.addEventListener("keydown", evento => {
 document.addEventListener("click", evento => {
   if (!menu.contains(evento.target) && !botonMenu.contains(evento.target)) cambiarMenu(false);
 });
+
+menu.addEventListener("click", e => {
+  if (e.target.closest("a")) cambiarMenu(false);
+});
+
+const imprimirFicha = document.getElementById("cv");
+if (imprimirFicha) {
+  imprimirFicha.hidden = false;
+  imprimirFicha.addEventListener("click", () => window.print());
+}
+
+// Señalar la sección de precios al entrar por su enlace directo.
+function paginaActiva() {
+  const producto = menu.querySelector('[href="producto.html"][aria-current], [href="producto.html"].en-producto');
+  if (!producto) return;
+  const precios = menu.querySelector('[href="producto.html#planes"]');
+  producto.classList.add("en-producto");
+  const esPrecio = location.hash === "#planes";
+  (esPrecio ? producto : precios).removeAttribute("aria-current");
+  (esPrecio ? precios : producto).setAttribute("aria-current", esPrecio ? "location" : "page");
+}
+window.addEventListener("hashchange", paginaActiva);
+paginaActiva();

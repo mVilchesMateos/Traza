@@ -3,12 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Producto · Traza</title>
-    <meta name="description" content="Descubre el registro de custodia de Traza, sus aplicaciones en equipos forenses y las suscripciones previstas.">
+    <title>Cómo funciona Traza · Producto y precios</title>
+    <meta name="description" content="Sigue una investigación con Traza. Descubre qué aporta el perito, cómo se comprueba una copia y qué recibe la empresa si sospecha una fuga de datos.">
     <meta name="theme-color" content="#050f1b">
     <link rel="icon" href="../images/traza.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../css/estilos.css">
     <script defer src="../js/menu.js"></script>
+    <script defer src="../js/planes.js"></script>
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -18,90 +19,148 @@
         <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
         <nav id="menu" aria-label="Principal">
           <a href="producto.html" aria-current="page">Producto</a>
+          <a href="demo.html">Demo</a>
+          <a href="producto.html#planes">Precios</a>
           <a href="empresa.html">Empresa</a>
           <a href="equipo.html">Equipo</a>
           <a href="blog.html">Blog</a>
           <a href="socios.html">Socios</a>
-          <a href="faq.html">FAQ</a>
+          <a href="faq.html">Ayuda</a>
         </nav>
         <a class="btn contact" href="contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
       </div>
     </header>
     <main id="contenido">
       <section class="intro">
-        <div class="wrap">
-          <p class="label">Producto</p>
-          <h1>Del archivo al <em>informe.</em></h1>
-          <p class="lead">Cuando el registro de entregas está en una hoja de cálculo y las conclusiones viajan por correo, cuesta saber qué copia revisó cada persona. Traza reúne ese recorrido en una ficha por evidencia.</p>
-          <div class="actions">
-            <a class="btn primary" href="demo.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.7v14.6L19 12z"/></svg>Probar la demo</a>
-            <a class="btn outline" href="#planes">Planes y precios</a>
+        <div class="wrap split product-intro">
+          <div>
+            <p class="label">Investigación digital</p>
+            <h1>¿Qué hace <em>Traza?</em></h1>
+            <p class="lead">Traza es un programa por suscripción para peritos informáticos y equipos de seguridad. Cuando una empresa sospecha que se ha filtrado un archivo, les ayuda a averiguar si se copió a un USB, se envió por correo o se descargó desde un enlace.</p>
+            <p>El perito aporta los registros de actividad de cada sistema. Traza verifica las copias y reúne las acciones relacionadas en una sola cronología. Así, al revisar el informe, el perito puede localizar la prueba de cada hecho sin tener que buscarla en varios archivos.</p>
+            <div class="actions">
+              <a class="btn primary" href="#como-funciona">Ver un caso paso a paso</a>
+              <a class="btn outline" href="#planes">Ver precios</a>
+            </div>
           </div>
+          <img src="../images/disco.webp" width="836" height="470" alt="Interior de un disco duro con el cabezal sobre los platos">
         </div>
       </section>
-      <section class="wrap block split">
-        <div>
-          <p class="label">Cómo funciona</p>
-          <h2>Una ficha para cada copia.</h2>
-          <p>La ficha vincula el origen del archivo con su huella de referencia. Cada cambio de custodia añade la persona responsable, la hora, el motivo y el lugar de conservación.</p>
-          <p>Al analizar la copia, el equipo contrasta su huella, ordena los eventos y redacta el informe. El original permanece en el depósito de la organización.</p>
-        </div>
-        <div class="casebox">
-          <div class="spread small">
-            <b>EV-024 / actividad.log</b><span>UTC</span>
+      <section id="como-funciona" class="wrap block investigacion" aria-labelledby="usb-titulo">
+        <p class="label">Caso ficticio · EV-024</p>
+        <h2 id="usb-titulo">¿Se llevaron la lista de clientes?</h2>
+        <p class="lead">Alguien conectó una memoria USB al portátil de ventas. La responsable del departamento pide a un perito que averigüe si se copió el archivo <b>clientes.xlsx</b> a esa memoria.</p>
+        <article class="paso">
+          <div>
+            <p class="label">01 · Recogida de pruebas</p>
+            <h3>¿Qué aporta el perito?</h3>
+            <p>El equipo de soporte le entrega el registro de actividad del portátil. Es un archivo de texto donde el ordenador anota acciones y horas. Basta con mirar esas anotaciones para saber cuándo se conectó el USB, sin abrir la lista de clientes.</p>
+            <p>El perito abre un expediente en Traza y anota quién entregó el registro, cuándo lo recibió y dónde se guarda el original. Ese historial de entregas y revisiones se llama <strong>cadena de custodia</strong>.</p>
           </div>
-          <ol class="timeline">
-            <li>
-              <time>09:12</time>
-              <div>
-                <b>Recepción del registro</b>
-                <p>Soporte entrega el archivo de actividad del portátil.</p>
-              </div>
-            </li>
-            <li>
-              <time>09:24</time>
-              <div>
-                <b>Verificación de la copia</b>
-                <p>El laboratorio compara las huellas SHA-256.</p>
-              </div>
-            </li>
-            <li>
-              <time>10:05</time>
-              <div>
-                <b>Revisión de los accesos</b>
-                <p>El equipo de análisis contrasta los eventos.</p>
-              </div>
-            </li>
-          </ol>
+          <div class="muestra-registro">
+            <div class="ficha-top"><b>Ficha de la prueba</b><span>EV-024</span></div>
+            <dl class="datos">
+              <div><dt>Archivo recibido</dt><dd><code>actividad.log</code></dd></div>
+              <div><dt>Procedencia</dt><dd>Portátil PT-07 de Ventas</dd></div>
+              <div><dt>Entregado por</dt><dd>Equipo de soporte</dd></div>
+              <div><dt>Recepción</dt><dd>12 nov 2026 · 09:12 UTC</dd></div>
+              <div><dt>Original</dt><dd>Depósito L-03</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="paso">
+          <div>
+            <p class="label">02 · Verificación</p>
+            <h3>¿Qué copia se puede usar?</h3>
+            <p>El perito trabaja con copias para conservar el original. Aquí tiene dos versiones de <code>actividad.log</code>. En una, la carpeta se abrió a las 08:43. En la otra, cinco minutos después. Esa diferencia cambia el orden de los hechos.</p>
+            <p>Traza calcula una <strong>huella digital</strong>, un código que depende del contenido del archivo. Lo compara con el que el laboratorio guardó al recibir el original. En este caso coincide la copia A, así que Traza deja la B fuera del informe.</p>
+          </div>
+          <div class="muestra-registro">
+            <div class="ficha-top"><b>Actividad del portátil</b><span>actividad.log</span></div>
+            <div class="comparar-hora">
+              <div><b>Copia A</b><span>Coincide con el original</span></div>
+              <samp><strong>08:43</strong> | Carpeta abierta | Clientes</samp>
+            </div>
+            <div class="comparar-hora distinta">
+              <div><b>Copia B</b><span>Huella distinta</span></div>
+              <samp><strong>08:48</strong> | Carpeta abierta | Clientes</samp>
+            </div>
+            <p class="detalle-registro">La comprobación compara el contenido de cada copia con la referencia del laboratorio. No indica quién cambió la hora ni por qué.</p>
+          </div>
+        </article>
+        <article class="paso">
+          <div>
+            <p class="label">03 · Reconstrucción</p>
+            <h3>¿Cómo sabe Traza que hubo una copia?</h3>
+            <p>El registro del portátil dice que alguien abrió la carpeta Clientes mientras el USB estaba conectado. Podría haberse limitado a consultar la lista.</p>
+            <p>El perito incorpora el registro de transferencias. Traza identifica el portátil <strong>PT-07</strong> como origen de la copia y reconoce en el destino el mismo <strong>USB-16</strong> que figuraba en el primer registro. Al ordenar las entradas por hora, sitúa la transferencia entre la conexión y la retirada del USB.</p>
+            <p>La clave está en la línea de las 08:45. Identifica el archivo, el destino y el resultado de la operación.</p>
+          </div>
+          <div class="muestra-registro">
+            <div class="ficha-top"><b>Portátil PT-07</b><span>Dos fuentes · UTC</span></div>
+            <ol class="events">
+              <li><time>08:40</time><span>Se conecta la memoria USB-16.<small>Actividad del portátil</small></span></li>
+              <li><time>08:43</time><span>Se abre la carpeta Clientes.<small>Actividad del portátil</small></span></li>
+              <li class="nuevo"><time>08:45</time><span>Se copia clientes.xlsx a USB-16.<small>Transferencias USB</small></span></li>
+              <li><time>08:51</time><span>Se retira la memoria USB-16.<small>Actividad del portátil</small></span></li>
+            </ol>
+            <div class="linea-clave"><b>Entrada del registro de transferencias</b>
+              <samp>08:45 | PT-07 | Clientes/clientes.xlsx | USB-16 | <strong>Copia completada</strong></samp>
+            </div>
+          </div>
+        </article>
+        <article class="paso">
+          <div>
+            <p class="label">04 · Informe</p>
+            <h3>¿Qué puede decirle el perito a la empresa?</h3>
+            <p>Traza prepara un borrador con los hechos y la fuente de cada uno. El perito lo revisa y explica qué sabe con certeza. La lista se copió al USB. Para atribuir la acción a una persona o saber si tenía permiso, tendrá que buscar otras pruebas.</p>
+            <p>La empresa recibe un resumen que puede guardar en PDF. Si otro perito necesita revisar el trabajo, la versión técnica en texto incluye las líneas originales, las huellas de verificación y el historial de custodia.</p>
+          </div>
+          <div class="paper-preview light">
+            <div class="sheet-head"><b>Traza</b><span>Informe · EV-024</span></div>
+            <h3>Copia confirmada</h3>
+            <p>El 12 de noviembre a las 08:45 UTC se copió <b>clientes.xlsx</b> desde el portátil PT-07 a la memoria USB-16.<small>Fuente · Transferencias USB</small></p>
+            <p class="limit"><b>Nota del perito</b><br>Queda por identificar a la persona que utilizó el equipo. Recomiendo comprobar qué sesión estaba abierta y quién tenía acceso al portátil a esa hora.</p>
+          </div>
+        </article>
+        <div class="prueba-guia">
+          <p>En la demo puedes comprobar las dos copias y añadir o quitar el registro de transferencias para ver cómo cambia el informe. Los archivos son ficticios.</p>
+          <a class="btn primary" href="demo.html?caso=usb">Investigar el USB</a>
         </div>
       </section>
       <section class="tint">
-        <div class="wrap block split">
-          <div>
-            <p class="label">Aplicaciones</p>
-            <h2>¿Qué necesita aclarar tu equipo?</h2>
-            <p>Traza parte de las copias y registros que obtiene el personal autorizado. La adquisición forense se realiza con herramientas especializadas.</p>
-          </div>
-          <div class="folds">
-            <details open>
-              <summary>Posible fuga de información</summary>
-              <p>Al conectar una memoria USB, el sistema puede registrar su identificador y hora de conexión. El equipo contrasta ese dato con los registros de acceso y de escritura antes de atribuir una copia.</p>
-            </details>
-            <details>
-              <summary>Incidente de ransomware</summary>
-              <p>El analista relaciona los primeros avisos de cifrado con registros del servidor y anota qué sistemas siguen sin examinar. La cronología permite delimitar el intervalo afectado.</p>
-            </details>
-            <details>
-              <summary>Revisión de una investigación</summary>
-              <p>Un segundo profesional comprueba qué versión se examinó, con qué herramienta y qué limitaciones se anotaron. Si falta un traspaso de custodia, puede pedir que se aclare antes de cerrar el informe.</p>
-            </details>
+        <div class="wrap block alternativas">
+          <p class="label">Otros usos de Traza</p>
+          <h2>¿Y si el archivo salió por Internet?</h2>
+          <div class="split">
+            <article>
+              <h3>Un contrato en la carpeta Enviados</h3>
+              <p>El buzón guarda el mensaje M-84 con el contrato adjunto. Al buscar ese identificador en el registro del servidor, Traza muestra que la entrega se rechazó a las 11:24. El contrato no llegó por ese envío.</p>
+              <a class="btn outline" href="demo.html?caso=correo">Investigar el correo</a>
+            </article>
+            <article>
+              <h3>Un presupuesto con enlace público</h3>
+              <p>El enlace L-52 estuvo activo once minutos. Traza encuentra una vista previa durante ese intervalo, pero el portal no registraba las descargas. La empresa sigue sin saber si alguien se quedó con una copia.</p>
+              <a class="btn outline" href="demo.html?caso=nube">Investigar el enlace</a>
+            </article>
           </div>
         </div>
       </section>
       <section id="planes" class="wrap block">
         <p class="label">Suscripción mensual</p>
         <h2>Planes y precios</h2>
-        <p class="measure">Todos los planes incluyen la ficha de custodia, la verificación y la cronología. El precio propuesto depende del número de personas y de los expedientes abiertos a la vez.</p>
+        <p class="measure">Introduce el número de personas y de expedientes activos. Verás la cuota mensual más baja que cubre ambos requisitos. Cada plan incluye la verificación de copias y la descarga de informes.</p>
+        <form class="estimator" id="estimador" hidden>
+          <div class="dimensions">
+            <label for="usuarios">Personas en el equipo<input type="number" inputmode="numeric" min="1" step="1" value="3" id="usuarios" required></label>
+            <label for="asuntos">Casos abiertos a la vez<input type="number" inputmode="numeric" min="1" step="1" value="12" id="asuntos" required></label>
+          </div>
+          <div class="quote" role="status" aria-atomic="true">
+            <strong id="recomendacion"></strong>
+            <p id="explicacion"></p>
+          </div>
+          <a class="btn primary" id="consultar" href="contacto.html">Consultar plan</a>
+        </form>
         <div class="grid3">
           <article class="panel plan">
             <h3>Individual</h3>
@@ -135,7 +194,7 @@
                 Revisión por otro analista
               </li>
             </ul>
-            <a class="btn primary" href="contacto.html?plan=Equipo">Consultar Equipo</a>
+            <a class="btn outline" href="contacto.html?plan=Equipo">Consultar Equipo</a>
           </article>
           <article class="panel plan">
             <h3>Laboratorio</h3>
@@ -155,6 +214,11 @@
             <a class="btn outline" href="contacto.html?plan=Laboratorio">Consultar Laboratorio</a>
           </article>
         </div>
+        <details class="billing">
+          <summary>¿Cómo se ha fijado el precio?</summary>
+          <p>La cuota cubre al equipo completo. Cada caso abierto puede reunir varios documentos sin que cambie el precio. Así, incluir un registro más en la investigación no encarece el informe.</p>
+          <p>Individual está pensado para un solo perito. Equipo reparte el coste de la revisión entre un máximo de cinco personas. Con las cinco plazas ocupadas, la cuota equivale a 17,80 € por persona al mes. Laboratorio amplía la capacidad a cien casos e incluye formación inicial.</p>
+        </details>
         <p class="note">Oferta simulada para el proyecto académico. La demo utiliza datos de ejemplo y no admite compras ni expedientes reales.</p>
       </section>
     </main>
@@ -162,11 +226,11 @@
       <div class="wrap foot">
         <div>
           <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
-          <p>Custodia de evidencias digitales</p>
+          <p>Software de investigación forense digital</p>
         </div>
         <div>
           <h2>Producto</h2>
-          <a href="producto.html" aria-current="page">Producto</a>
+          <a href="producto.html" aria-current="page">Cómo funciona</a>
           <a href="demo.html">Demo interactiva</a>
           <a href="blog.html">Blog</a>
         </div>

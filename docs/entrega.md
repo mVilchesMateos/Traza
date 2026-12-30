@@ -8,7 +8,14 @@
 
 La entrega de la web es individual. El organigrama y las páginas de la startup mantienen los cuatro perfiles de la propuesta empresarial basada en la memoria del Grupo 2. El historial de la práctica recoge las aportaciones reales al repositorio.
 
-El [organigrama](../public/equipo.html) da acceso a las fichas de [Laura](../public/laura.html), [Rodrigo](../public/rodrigo.html), [Gema](../public/gema.html) y [Marta](../public/marta.html). En esta primera versión, las iniciales reservan el espacio de cada fotografía. Revisar los datos de las fichas, las imágenes y los enlaces personales antes de publicar la versión de entrega.
+| Perfil de la empresa | Ficha | Imagen compartida con el organigrama |
+| --- | --- | --- |
+| Laura Antón Arias | [Laura](../public/laura.html) | `images/equipo/laura.webp` |
+| Rodrigo Barrios Kartika | [Rodrigo](../public/rodrigo.html) | `images/equipo/rodrigo.webp` |
+| Gema Sánchez Jiménez | [Gema](../public/gema.html) | `images/equipo/gema.webp` |
+| Marta Vilches Mateos | [Marta](../public/marta.html) | `images/equipo/marta.webp` |
+
+Los retratos de la maqueta son avatares provisionales. El enunciado pide fotografías reales en la versión de entrega. Antes de publicar datos de otras personas, confirmar qué información y fotografías pueden mostrarse en la modalidad individual. Revisar también los enlaces personales y actualizar las referencias a los avatares y sus textos alternativos si se sustituyen las imágenes.
 
 ## 2. Repositorio y publicación
 
@@ -21,9 +28,9 @@ El [organigrama](../public/equipo.html) da acceso a las fichas de [Laura](../pub
 ## 3. Comprobaciones antes de entregar
 
 1. Probar los enlaces de navegación, el regreso al inicio desde el logotipo, las cuatro fichas, el blog y los enlaces externos en móvil y ordenador.
-2. En la demo del USB, verificar una copia distinta de la referencia y comprobar que el formulario de conclusiones permanece desactivado.
-3. Elegir la copia que coincide, revisar las opciones y descargar el informe. Al cambiar de muestra, comprobar que el ejercicio se reinicia.
-4. Abrir la consulta de un plan de producto y revisar la validación del formulario de contacto.
+2. En la demo del USB, verificar B y después A. Añadir y quitar el registro de transferencias para observar cómo cambia la conclusión. En el correo la copia que coincide es B y en la nube es A.
+3. Descargar un informe de una fuente y otro de dos. Revisar la nota del analista y comprobar que el reinicio la borra.
+4. En Producto, consultar el plan Equipo. Comprobar que el formulario recoge el plan, rechaza datos inválidos y confirma la simulación sin enviar nada.
 
 ## 4. Archivos para Canvas
 
@@ -48,13 +55,19 @@ El ZIP se crea un nivel por encima de la carpeta de trabajo. Incluye la web, el 
 
 ## 5. Para preparar la defensa
 
-**¿Qué demuestra el caso EV-024?** El portátil registró la conexión de una memoria USB y la apertura de la carpeta de clientes. Para determinar si se copió algún archivo hace falta otra prueba, como un registro de transferencias.
+**¿Qué vende Traza?** Una suscripción a un programa que ayuda al perito a contrastar los registros de una posible fuga de datos y a explicar sus conclusiones al cliente.
+
+**¿Qué hace Traza?** Una empresa quiere saber si alguien se llevó su lista de clientes. El perito cuenta con dos registros. El primero indica que se abrió una carpeta. El segundo documenta una copia al USB. Traza ayuda a verificar el archivo de trabajo y ordenar las anotaciones. El perito puede explicar por qué la copia está confirmada y por qué todavía desconoce quién la hizo. En la [guía del producto](../public/producto.html#como-funciona) se ve cómo llega a esa conclusión. La web utiliza ejemplos preparados. El análisis automático de registros reales queda fuera del prototipo.
+
+**¿Cómo se puede enseñar el producto en un minuto?** Elige Correo externo en la portada. Muestra que el contrato aparece en Enviados. Añade el registro de entrega y localiza el rechazo de las 11:24. Abre el caso completo, verifica B y señala qué registro respalda cada hecho. Para terminar, muestra el caso del enlace. Allí la segunda prueba deja la pregunta abierta.
 
 **¿Por qué hay dos cronologías?** Los eventos de actividad indican lo que registró el portátil entre las 08:40 y las 08:51 UTC. Las entradas a partir de las 09:12 explican qué hizo el equipo con el registro una vez recogido.
 
-**¿Por qué cambia el resultado si solo varía un minuto?** Los textos que convierten las muestras en bytes son distintos. Web Crypto calcula una huella diferente para las dos cadenas. Compararla exige una referencia de confianza. Aquí esa referencia viaja en el código porque se trata de un ejercicio cerrado.
+**¿Por qué cambia el resultado si solo varía la hora?** Al convertir los textos de las muestras en bytes se obtienen secuencias distintas. Web Crypto calcula una huella diferente para las dos cadenas. Compararla exige una referencia de confianza. Aquí esa referencia viaja en el código porque se trata de un ejercicio cerrado.
 
-**¿Por qué se desactiva el informe al cambiar de copia?** Se ha seleccionado otra muestra. La verificación anterior y la respuesta elegida dejan de ser válidas. Si un cálculo aún estaba en marcha, la versión de la selección impide que su resultado se aplique a la copia nueva.
+**¿Por qué desaparece el informe al cambiar de copia?** El resultado anterior corresponde al archivo que dejamos de consultar. Cada selección tiene un número de versión para evitar que un cálculo en curso se aplique a la copia nueva.
+
+**¿Qué aporta el registro de transferencias?** Permite documentar qué archivo se copió, el destino y la hora. Los datos del ejemplo no identifican al autor.
 
 **¿Cómo se conserva el plan elegido sin una base de datos?** El enlace añade un parámetro como `?plan=Equipo`. Contacto lo lee con `URLSearchParams` y solo selecciona valores admitidos. Los textos escritos por el usuario no pasan a la URL.
 

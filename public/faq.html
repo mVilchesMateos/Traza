@@ -9,6 +9,7 @@
     <link rel="icon" href="../images/traza.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../css/estilos.css">
     <script defer src="../js/menu.js"></script>
+    <script defer src="../js/preguntas.js"></script>
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -18,11 +19,13 @@
         <button class="toggle" type="button" aria-controls="menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menú</button>
         <nav id="menu" aria-label="Principal">
           <a href="producto.html">Producto</a>
+          <a href="demo.html">Demo</a>
+          <a href="producto.html#planes">Precios</a>
           <a href="empresa.html">Empresa</a>
           <a href="equipo.html">Equipo</a>
           <a href="blog.html">Blog</a>
           <a href="socios.html">Socios</a>
-          <a href="faq.html" aria-current="page">FAQ</a>
+          <a href="faq.html" aria-current="page">Ayuda</a>
         </nav>
         <a class="btn contact" href="contacto.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
       </div>
@@ -36,8 +39,33 @@
         </div>
       </section>
       <section aria-label="Consultas habituales" class="read block">
+        <div id="buscador" hidden>
+          <label for="buscar">Buscar en las preguntas y respuestas</label>
+          <div class="search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="buscar" type="search" placeholder="Prueba con «informe» o «precio»" autocomplete="off"></div>
+          <p id="contador" role="status"></p>
+        </div>
         <div class="folds">
           <details open>
+            <summary>¿Para qué sirve Traza y quién lo utiliza?</summary>
+            <p>Una empresa sospecha que se ha filtrado un documento y pide ayuda a un perito o a su equipo de seguridad. Estos profesionales usan Traza para reconstruir el recorrido del archivo a partir de las anotaciones de cada sistema. El programa reúne las pruebas y prepara un informe en el que se puede comprobar de dónde sale cada dato. Puedes <a href="producto.html#como-funciona">seguir una investigación paso a paso</a>.</p>
+          </details>
+          <details>
+            <summary>¿Qué aporta el perito y qué hace el programa?</summary>
+            <p>El perito obtiene los registros de actividad de los equipos implicados y documenta su procedencia. Traza comprueba la copia con la que va a trabajar y ordena los hechos por hora. Para relacionar dos entradas busca un dato común, como el identificador de un mensaje. El perito revisa las coincidencias, explica las dudas y decide qué conclusiones puede defender.</p>
+          </details>
+          <details>
+            <summary>¿Hace falta leer el contenido de los documentos?</summary>
+            <p>Depende de la pregunta. En el <a href="demo.html?caso=usb">caso del USB</a> se investiga si se copió un archivo llamado clientes.xlsx. El registro de transferencias contiene el nombre, el destino y el resultado de la copia. Para comprobar qué personas figuraban en esa lista harían falta datos que el registro no contiene.</p>
+          </details>
+          <details>
+            <summary>¿Qué ocurre si falta un registro?</summary>
+            <p>El informe se limita a los hechos documentados. Por ejemplo, ver un correo en Enviados solo permite saber que se intentó enviar. Si el perito consigue el registro del servidor, puede añadirlo al expediente y comprobar si ese mensaje fue aceptado o rechazado. <a href="demo.html?caso=correo">Pruébalo con el contrato adjunto</a>.</p>
+          </details>
+          <details>
+            <summary>¿Traza vigila los ordenadores de mi empresa?</summary>
+            <p>Traza sirve para investigar un incidente a partir de registros ya obtenidos. La demo no accede a tus dispositivos ni lee tus archivos. Trabaja con tres ejemplos ficticios.</p>
+          </details>
+          <details>
             <summary>¿Qué es una cadena de custodia?</summary>
             <p>Es el registro del recorrido de una evidencia desde que se recoge. Documenta quién la recibe y entrega, las fechas, el motivo de cada intervención y dónde se conserva.</p>
           </details>
@@ -51,19 +79,19 @@
           </details>
           <details>
             <summary>¿Puedo probar Traza con una evidencia real?</summary>
-            <p>Utiliza únicamente el <a href="demo.html">caso de muestra</a>. Esta versión funciona en memoria, carece de controles de acceso y no presta un servicio de custodia real.</p>
+            <p>Utiliza únicamente los <a href="demo.html">tres casos de muestra</a>. Esta versión funciona en memoria, carece de controles de acceso y no presta un servicio de custodia real.</p>
           </details>
           <details>
             <summary>¿Qué puedo descargar?</summary>
-            <p>Tras elegir una conclusión respaldada por el registro verificado, puedes descargar un archivo de texto con las huellas, la cronología y los límites del hallazgo. Es un ejercicio didáctico sin valor pericial.</p>
+            <p>Puedes descargar el informe en texto con los códigos de verificación o imprimir un resumen en PDF. Tu nota de analista se incluye en ambos formatos. Se borra al cambiar de copia, de caso o al reiniciar. Todos los datos son ficticios.</p>
           </details>
           <details>
             <summary>¿Necesito conexión a Internet?</summary>
-            <p>Una vez descomprimido el proyecto, abre index.html. Las fuentes y las imágenes están incluidas. Los enlaces a empresas y fuentes externas sí necesitan conexión. Si el navegador no ofrece Web Crypto, se indican las huellas precalculadas de las dos muestras.</p>
+            <p>Una vez descomprimido el proyecto, abre index.html. Las fuentes y las imágenes están incluidas. Los enlaces a empresas y fuentes externas sí necesitan conexión. Si el navegador no ofrece Web Crypto, se indican las huellas precalculadas de las muestras de cada caso.</p>
           </details>
           <details>
             <summary>¿Cuánto cuesta?</summary>
-            <p>El modelo contempla <a href="producto.html#planes">tres suscripciones mensuales</a> según los usuarios y los casos abiertos. Son precios simulados. Aquí no se realizan cobros.</p>
+            <p>El precio depende del número de personas y de casos abiertos. Las cuotas propuestas son 29 €, 89 € y 219 € al mes, por equipo. Puedes <a href="producto.html#planes">calcular qué plan te corresponde</a> con tus cifras. La web no realiza cobros.</p>
           </details>
           <details>
             <summary>¿Qué pasa con mis datos de contacto?</summary>
@@ -85,11 +113,11 @@
       <div class="wrap foot">
         <div>
           <a class="brand" href="../index.html" aria-label="Traza, inicio"><img src="../images/traza.svg" width="41" height="41" alt="">Traza</a>
-          <p>Custodia de evidencias digitales</p>
+          <p>Software de investigación forense digital</p>
         </div>
         <div>
           <h2>Producto</h2>
-          <a href="producto.html">Producto</a>
+          <a href="producto.html">Cómo funciona</a>
           <a href="demo.html">Demo interactiva</a>
           <a href="blog.html">Blog</a>
         </div>
