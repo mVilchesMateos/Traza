@@ -2,7 +2,7 @@
 
 **Marta Vilches Mateos · Práctica 2 · Fundamentos de la Ingeniería Informática**
 
-[Repositorio](https://github.com/mVilchesMateos/Traza) · [Documento de diseño](../README.md) · [Mapa de navegación](mapa.svg)
+[Web pública](https://mvilchesmateos.github.io/Traza/) · [Repositorio](https://github.com/mVilchesMateos/Traza) · [Documento de diseño](../README.md) · [Mapa de navegación](mapa.svg)
 
 ## 1. Autoría, equipo y perfiles
 
@@ -10,10 +10,10 @@ La entrega de la web es individual. El organigrama y las páginas de la startup 
 
 | Perfil de la empresa | Ficha | Imagen compartida con el organigrama |
 | --- | --- | --- |
-| Laura Antón Arias | [Laura](../public/laura.html) | `images/equipo/laura.webp` |
-| Rodrigo Barrios Kartika | [Rodrigo](../public/rodrigo.html) | `images/equipo/rodrigo.webp` |
-| Gema Sánchez Jiménez | [Gema](../public/gema.html) | `images/equipo/gema.webp` |
-| Marta Vilches Mateos | [Marta](../public/marta.html) | `images/equipo/marta.webp` |
+| Laura Antón Arias | [Laura](https://mvilchesmateos.github.io/Traza/public/laura.html) | `images/equipo/laura.webp` |
+| Rodrigo Barrios Kartika | [Rodrigo](https://mvilchesmateos.github.io/Traza/public/rodrigo.html) | `images/equipo/rodrigo.webp` |
+| Gema Sánchez Jiménez | [Gema](https://mvilchesmateos.github.io/Traza/public/gema.html) | `images/equipo/gema.webp` |
+| Marta Vilches Mateos | [Marta](https://mvilchesmateos.github.io/Traza/public/marta.html) | `images/equipo/marta.webp` |
 
 Los retratos de la maqueta son avatares provisionales. El enunciado pide fotografías reales en la versión de entrega. Antes de publicar datos de otras personas, confirmar qué información y fotografías pueden mostrarse en la modalidad individual. Revisar también los enlaces personales y actualizar las referencias a los avatares y sus textos alternativos si se sustituyen las imágenes.
 
@@ -22,15 +22,22 @@ Los retratos de la maqueta son avatares provisionales. El enunciado pide fotogra
 - Comprobar en la configuración del repositorio que `hectormolgar` tiene acceso. Si su invitación aparece pendiente, dejar constancia del estado real.
 - Registrar y subir las mejoras a medida que se desarrollen. El enunciado pide al menos tres contribuciones diferenciadas por integrante a lo largo del proyecto.
 - Revisar la fecha de cierre de Canvas. El enunciado prohíbe hacer cambios en el repositorio fuera de plazo.
-- Con la web lista para publicar, configurar GitHub Pages desde la rama `main` y la carpeta `/(root)`. El archivo `index.html` debe estar en la raíz.
-- Verificar la visibilidad pública que pide la práctica. Abrir la web y el repositorio en una ventana sin sesión iniciada y actualizar el README con la URL real de Pages.
+- Conservar el archivo `index.html` en la raíz. La web se publica desde la rama `main` y la carpeta `/(root)`.
+- Después de cada actualización, comprobar la web y el repositorio en una ventana sin sesión iniciada. La nueva portada se reconoce por el título «Software para investigar fugas de datos».
 
-## 3. Comprobaciones antes de entregar
+## 3. Pruebas sobre la web publicada
 
-1. Probar los enlaces de navegación, el regreso al inicio desde el logotipo, las cuatro fichas, el blog y los enlaces externos en móvil y ordenador.
-2. En la demo del USB, verificar B y después A. Añadir y quitar el registro de transferencias para observar cómo cambia la conclusión. En el correo la copia que coincide es B y en la nube es A.
-3. Descargar un informe de una fuente y otro de dos. Revisar la nota del analista y comprobar que el reinicio la borra.
-4. En Producto, consultar el plan Equipo. Comprobar que el formulario recoge el plan, rechaza datos inválidos y confirma la simulación sin enviar nada.
+La siguiente lista sirve para comprobar el despliegue en un navegador sin sesión de GitHub. Cada fila indica qué resultado se espera.
+
+| Página | Acción | Resultado esperado |
+| --- | --- | --- |
+| [Inicio](https://mvilchesmateos.github.io/Traza/) | Abrir la portada y añadir «Transferencias USB». | Aparece la copia de las 08:45 en la cronología y en el extracto del informe. Al retirar esa fuente, ambos vuelven a mostrar que falta una prueba. |
+| [Correo](https://mvilchesmateos.github.io/Traza/public/demo.html?caso=correo) | Verificar A, probar B y añadir el registro de entrega. | Traza descarta A. Con B y el segundo registro se identifica el rechazo de M-84 a las 11:24. |
+| [Enlace](https://mvilchesmateos.github.io/Traza/public/demo.html?caso=nube) | Verificar A, añadir el registro de accesos y descargar el informe. | El texto indica que la vista previa de las 15:14 no permite confirmar una descarga. |
+| [Planes](https://mvilchesmateos.github.io/Traza/public/producto.html#planes) | Introducir una persona y pasar de cinco a seis casos. Abrir la consulta del plan Equipo. | La cuota cambia de 29 a 89 euros. El formulario recoge el plan y avisa si faltan datos. |
+| [Equipo](https://mvilchesmateos.github.io/Traza/public/equipo.html) | Entrar en la ficha de Marta, abrir su enlace profesional y volver al organigrama. | El enlace lleva a la cuenta mVilchesMateos. El organigrama conserva sus cuatro perfiles. |
+
+Repetir la navegación desde un teléfono y desde el ordenador con el teclado. Comprobar el foco, el regreso al inicio desde el logotipo, las fichas, el blog y los enlaces externos. Anotar en la documentación cualquier incidencia observada y cómo se resolvió.
 
 ## 4. Archivos para Canvas
 
@@ -57,7 +64,7 @@ El ZIP se crea un nivel por encima de la carpeta de trabajo. Incluye la web, el 
 
 **¿Qué vende Traza?** Una suscripción a un programa que ayuda al perito a contrastar los registros de una posible fuga de datos y a explicar sus conclusiones al cliente.
 
-**¿Qué hace Traza?** Una empresa quiere saber si alguien se llevó su lista de clientes. El perito cuenta con dos registros. El primero indica que se abrió una carpeta. El segundo documenta una copia al USB. Traza ayuda a verificar el archivo de trabajo y ordenar las anotaciones. El perito puede explicar por qué la copia está confirmada y por qué todavía desconoce quién la hizo. En la [guía del producto](../public/producto.html#como-funciona) se ve cómo llega a esa conclusión. La web utiliza ejemplos preparados. El análisis automático de registros reales queda fuera del prototipo.
+**¿Qué hace Traza?** Una empresa quiere saber si alguien se llevó su lista de clientes. El perito cuenta con dos registros. El primero indica que se abrió una carpeta. El segundo documenta una copia al USB. Traza ayuda a verificar el archivo de trabajo y ordenar las anotaciones. El perito puede explicar por qué la copia está confirmada y por qué todavía desconoce quién la hizo. En la [guía del producto](https://mvilchesmateos.github.io/Traza/public/producto.html#como-funciona) se ve cómo llega a esa conclusión. La web utiliza ejemplos preparados. El análisis automático de registros reales queda fuera del prototipo.
 
 **¿Cómo se puede enseñar el producto en un minuto?** Elige Correo externo en la portada. Muestra que el contrato aparece en Enviados. Añade el registro de entrega y localiza el rechazo de las 11:24. Abre el caso completo, verifica B y señala qué registro respalda cada hecho. Para terminar, muestra el caso del enlace. Allí la segunda prueba deja la pregunta abierta.
 

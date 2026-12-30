@@ -4,12 +4,13 @@
 **Entrega individual autorizada · Marta Vilches Mateos**  
 Fundamentos de la Ingeniería Informática · 1.º, Grupo 2, B2 · Universidad Francisco de Vitoria
 
-Traza es un programa por suscripción para peritos informáticos y equipos de seguridad que investigan posibles fugas de datos. En la [portada](index.html) se puede ver cómo cambia un informe al añadir un segundo registro. La [demo](public/demo.html) permite comparar las copias de cada expediente y descargar las conclusiones.
+Traza es un programa por suscripción para peritos informáticos y equipos de seguridad que investigan posibles fugas de datos. En la [portada](https://mvilchesmateos.github.io/Traza/) se puede ver cómo cambia un informe al añadir un segundo registro. La [demo](https://mvilchesmateos.github.io/Traza/public/demo.html) permite comparar las copias de cada expediente y descargar las conclusiones.
 
 | Datos de entrega | Estado del prototipo |
 | --- | --- |
 | Repositorio de la práctica | [mVilchesMateos/Traza](https://github.com/mVilchesMateos/Traza) |
-| GitHub Pages | Dirección prevista `https://mvilchesmateos.github.io/Traza/`. Pendiente de verificar tras la publicación. |
+| Perfil de la autora | [Marta Vilches Mateos](https://github.com/mVilchesMateos) |
+| Web pública | [Traza en GitHub Pages](https://mvilchesmateos.github.io/Traza/) |
 | Acceso del profesor | Comprobar el acceso de `hectormolgar` antes de la entrega. |
 | Perfiles | La maqueta conserva los cuatro perfiles de la startup y sus avatares provisionales. |
 | Historial | El historial para Canvas se exportará desde este repositorio al finalizar el desarrollo. |
@@ -38,9 +39,9 @@ La demo plantea tres encargos. El perito elige una copia y Traza compara su huel
 
 | Expediente | Copia coincidente | Qué añade el segundo registro | Qué queda por saber |
 | --- | --- | --- | --- |
-| [EV-024 · USB](public/demo.html?caso=usb) | A, 08:43 | La transferencia de `clientes.xlsx` a USB-16 terminó a las 08:45. | Quién hizo la copia. |
-| [EV-031 · Correo](public/demo.html?caso=correo) | B, 11:22 | El servidor rechazó M-84 a las 11:24, aunque se había guardado en Enviados. | Si hubo otro envío del contrato. |
-| [EV-042 · Enlace](public/demo.html?caso=nube) | A, 15:10 | Hubo una vista previa a las 15:14. El portal no registraba las descargas. | Si se descargó una copia. |
+| [EV-024 · USB](https://mvilchesmateos.github.io/Traza/public/demo.html?caso=usb) | A, 08:43 | La transferencia de `clientes.xlsx` a USB-16 terminó a las 08:45. | Quién hizo la copia. |
+| [EV-031 · Correo](https://mvilchesmateos.github.io/Traza/public/demo.html?caso=correo) | B, 11:22 | El servidor rechazó M-84 a las 11:24, aunque se había guardado en Enviados. | Si hubo otro envío del contrato. |
+| [EV-042 · Enlace](https://mvilchesmateos.github.io/Traza/public/demo.html?caso=nube) | A, 15:10 | Hubo una vista previa a las 15:14. El portal no registraba las descargas. | Si se descargó una copia. |
 
 El informe identifica la fuente de cada hecho y separa las observaciones del analista. El resumen se puede imprimir o guardar en PDF desde el navegador. El archivo de texto añade las huellas, la custodia y los datos de las muestras.
 
@@ -48,7 +49,7 @@ El informe identifica la fuente de cada hecho y separa las observaciones del ana
 
 La primera portada hablaba de organizar pruebas digitales. Durante la revisión surgió una duda concreta sobre la actividad de la empresa. ¿Se contrata a alguien para investigar o se compra una herramienta? La nueva portada presenta el software, el público al que va dirigido y el precio mensual. Un usuario puede probarlo con datos de muestra antes de consultar un plan.
 
-El [recorrido del caso del USB](public/producto.html#como-funciona) sigue una pregunta desde el encargo hasta la entrega. Cada paso muestra el documento que lo respalda, desde la ficha de recepción hasta el extracto del informe. En la portada, la cronología y el extracto comparten el mismo caso y las mismas fuentes. Al quitar el registro de transferencias desaparece la afirmación de que se copió el archivo.
+El [recorrido del caso del USB](https://mvilchesmateos.github.io/Traza/public/producto.html#como-funciona) sigue una pregunta desde el encargo hasta la entrega. Cada paso muestra el documento que lo respalda, desde la ficha de recepción hasta el extracto del informe. En la portada, la cronología y el extracto comparten el mismo caso y las mismas fuentes. Al quitar el registro de transferencias desaparece la afirmación de que se copió el archivo.
 
 En la primera demo se elegía la respuesta de un cuestionario. Ahora el visitante actúa sobre la prueba y ve cambiar la cronología. El correo se incluyó para mostrar que una segunda fuente puede desmentir la primera impresión. El enlace público sirve para explicar por qué a veces sigue faltando información. El estado del informe se expresa con palabras y color para que se entienda incluso al imprimir en blanco y negro.
 
@@ -66,7 +67,7 @@ Proponemos una suscripción mensual por equipo. La variable de precio es el volu
 | Equipo | 89 € | 5 | 25 |
 | Laboratorio | 219 € | 15 | 100 |
 
-La [calculadora](public/producto.html#planes) recomienda la cuota más económica que cubra a la vez los usuarios y los casos. Un laboratorio de cinco personas con 26 expedientes supera el límite de Equipo. Un perito con cinco casos puede seguir en Individual. La cuota de Equipo repartida entre cinco personas equivale a 17,80 € al mes por persona.
+La [calculadora](https://mvilchesmateos.github.io/Traza/public/producto.html#planes) recomienda la cuota más económica que cubra a la vez los usuarios y los casos. Un laboratorio de cinco personas con 26 expedientes supera el límite de Equipo. Un perito con cinco casos puede seguir en Individual. La cuota de Equipo repartida entre cinco personas equivale a 17,80 € al mes por persona.
 
 #### ¿En qué condiciones se cubrirían los costes?
 
@@ -140,7 +141,12 @@ Los enlaces remiten a empresas del sector. No hay acuerdos, patrocinios ni integ
 
 ## 6. Trabajo realizado y organización
 
-Primero se identificaron los apartados de la memoria que podían convertirse en funciones. Después se trazó el mapa, se construyó la portada y se añadió la comparación de registros. Las siguientes etapas incorporaron la empresa y las fichas, el cuaderno de casos, el formulario y las pruebas. El historial local del prototipo recoge esas etapas bajo la identidad del asistente.
+| Versión en el repositorio | Qué se puede comprobar |
+| --- | --- |
+| [Prototipo inicial · edb19d0](https://github.com/mVilchesMateos/Traza/commit/edb19d0) | La portada presenta el recorrido de una evidencia. En la demo del USB se verifica una copia antes de valorar tres posibles conclusiones. |
+| [Rediseño de la aplicación · e1f6511](https://github.com/mVilchesMateos/Traza/commit/e1f6511) | Se puede añadir o retirar una segunda fuente para ver cómo cambia el informe. La misma interacción permite investigar un correo y un enlace público. La página de producto incluye el cálculo de las cuotas. |
+
+Primero se identificaron los apartados de la memoria que podían convertirse en funciones. Después se trazó el mapa, se construyó la portada y se añadió la comparación de registros. Las siguientes etapas incorporaron la empresa y las fichas, el cuaderno de casos, el formulario y las pruebas. El repositorio agrupa estos cambios en versiones. El apartado 9 detalla en qué tareas se utilizó IA.
 
 La pregunta que guio la revisión de la web fue qué podía averiguar una empresa con Traza. A partir de esa duda se revisaron la portada, la explicación del producto y la demo del USB. El mismo caso permite comprobar si el texto de la web, el comportamiento de los botones y el informe descargado coinciden cuando se añade o se retira la segunda prueba. En la modalidad individual, este recorrido sirve para revisar en conjunto el contenido, el diseño y el funcionamiento del programa.
 
@@ -148,13 +154,14 @@ La pregunta que guio la revisión de la web fue qué podía averiguar una empres
 
 | Problema | Solución aplicada y forma de comprobarla |
 | --- | --- |
+| El repositorio privado impedía activar Pages con el plan gratuito. | Se cambió la visibilidad a pública y se publicó la web desde la raíz de la rama `main`. El archivo `index.html` ya estaba en esa carpeta. |
 | Las páginas secundarias están un nivel por debajo del inicio. Una ruta desde la raíz del dominio fallaría bajo el nombre del repositorio. | Se han utilizado rutas relativas y se ha revisado el destino de cada enlace, recurso y ancla interna. |
 | Un cambio de muestra podía dejar una conclusión anterior habilitada. | Cada selección invalida el resultado previo, oculta el informe y bloquea la exportación. |
 | Los valores SHA-256 son más anchos que algunas pantallas. | Se permite el salto dentro de la cadena sin recortar el valor. El caso pasa a una columna en pantallas estrechas. |
-| La memoria contiene nombres, pero no fotografías ni perfiles verificados. | La maqueta utiliza avatares de *Tomb Raider* identificados como tales. Hay que sustituirlos por fotografías reales y completar los enlaces antes de entregar la práctica. |
+| La memoria contiene nombres, pero no fotografías ni perfiles verificados. | La maqueta utiliza avatares de *Tomb Raider* identificados como tales. La ficha de Marta enlaza a su cuenta de GitHub. Quedan pendientes las fotografías reales y los enlaces profesionales de Laura, Rodrigo y Gema. |
 | Una confirmación genérica podría hacer creer que se envió un correo. | El botón indica que se simula el envío y el mensaje indica qué ha ocurrido con los datos. |
 
-Se revisaron las 17 páginas, sus 531 referencias internas y los ocho destinos externos de la web. Las seis muestras coinciden con sus respectivas huellas precalculadas. Se comprobaron las dos cronologías de cada expediente y 1.616 combinaciones de la calculadora, de 1 a 16 personas y de 1 a 101 casos. Queda por comprobar la versión desplegada en GitHub Pages.
+Se comprobaron las 17 páginas y sus 532 referencias internas. La web enlaza a nueve destinos externos. Las seis muestras coinciden con sus respectivas huellas precalculadas. Se comprobaron las dos cronologías de cada expediente y 1.616 combinaciones de la calculadora, de 1 a 16 personas y de 1 a 101 casos. En la primera versión publicada se verificó la copia A en la demo del USB. Al elegir la conclusión respaldada por el registro, se habilitó la descarga del informe.
 
 | Prueba en el navegador | Resultado observado |
 | --- | --- |
