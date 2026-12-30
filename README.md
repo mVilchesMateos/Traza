@@ -1,7 +1,7 @@
 # Traza · Documento de Diseño Detallado
 
 **Práctica 2 · Tu primera startup digital**  
-**Entrega individual autorizada · Marta Vilches Mateos**  
+**Entrega individual · Marta Vilches Mateos**  
 Fundamentos de la Ingeniería Informática · 1.º, Grupo 2, B2 · Universidad Francisco de Vitoria
 
 Traza es un programa por suscripción para peritos informáticos y equipos de seguridad que investigan posibles fugas de datos. En la [portada](https://mvilchesmateos.github.io/Traza/) se puede ver cómo cambia un informe al añadir un segundo registro. La [demo](https://mvilchesmateos.github.io/Traza/public/demo.html) permite comparar las copias de cada expediente y descargar las conclusiones.
@@ -11,9 +11,6 @@ Traza es un programa por suscripción para peritos informáticos y equipos de se
 | Repositorio de la práctica | [mVilchesMateos/Traza](https://github.com/mVilchesMateos/Traza) |
 | Perfil de la autora | [Marta Vilches Mateos](https://github.com/mVilchesMateos) |
 | Web pública | [Traza en GitHub Pages](https://mvilchesmateos.github.io/Traza/) |
-| Acceso del profesor | Comprobar el acceso de `hectormolgar` antes de la entrega. |
-| Perfiles | La maqueta conserva los cuatro perfiles de la startup y sus avatares provisionales. |
-| Historial | El historial para Canvas se exportará desde este repositorio al finalizar el desarrollo. |
 
 Para probar la web en local, abre `index.html`. La demo incluye tres casos ficticios y funciona sin instalar paquetes. La [guía de entrega](docs/entrega.md) reúne las comprobaciones y los pasos para generar el ZIP de Canvas.
 
